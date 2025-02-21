@@ -1,8 +1,7 @@
 ## Meeting 1
-
+------------
 ### Agenda:
 * Logistics
------------
 When: 04/29 to 05/02
 Where:?
 What: Workshop instead of hackathon
