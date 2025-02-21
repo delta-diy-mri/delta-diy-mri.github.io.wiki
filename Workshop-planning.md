@@ -1,3 +1,27 @@
+# Meeting 2 - 02/21/2025
+
+
+### Logistics:
+* Workshop locations - walk through with ZM - Monday 930 at Turner concourse: (ZM/SG/IEO)
+* Magnet, Gradient initial work that may be considered unsafe - 120A
+* Software - Turner concourse/waterfall (GR01)
+* RF and related - RF lab (IEO to provide room number) 
+* Website and flyer - potential designs - SG to present and discuss with all next week
+* Volunteers - 4 one per team + 1 for logistics; Wong, Raj, Africa DSI,  
+* Fundraising - Zaver, Barker, Van Zijl, Lu, JHTV, Ross, Morrison, SOE 
+* PR material - Tees, Stickers, Scrolls, ...
+* Budget - DELTA
+
+
+### Scanner/teams
+* Magnet simulation software - replacement for Opera - open-source
+* Gradient and shimming - SG
+* RF coil - move items
+* Software:: console, pypulseq, recon, UI - FID
+* Create resources
+
+
+
 # Meeting 1
 
 ### Logistics
@@ -22,27 +46,7 @@
 * Poster(s) of what to do - ZM
 * Volunteers
 
-# Meeting 2
 
-
-### Logistics:
-* Workshop locations - walk through with ZM - Monday 930 at Turner concourse: (ZM/SG/IEO)
-* Magnet, Gradient initial work that may be considered unsafe - 120A
-* Software - Turner concourse/waterfall (GR01)
-* RF and related - RF lab (IEO to provide room number) 
-* Website and flyer - potential designs - SG to present and discuss with all next week
-* Volunteers - 4 one per team + 1 for logistics; Wong, Raj, Africa DSI,  
-* Fundraising - Zaver, Barker, Van Zijl, Lu, JHTV, Ross, Morrison, SOE 
-* PR material - Tees, Stickers, Scrolls, ...
-* Budget - DELTA
-
-
-### Scanner/teams
-* Magnet simulation software - replacement for Opera - open-source
-* Gradient and shimming - SG
-* RF coil - move items
-* Software:: console, pypulseq, recon, UI - FID
-* Create resources
 
 
 
