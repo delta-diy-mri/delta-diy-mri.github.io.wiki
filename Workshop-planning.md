@@ -29,7 +29,7 @@
 
 ### Logistics:
 * Workshop locations - walk through with ZM - Monday 930 at Turner concourse: (ZM/SG/IEO)
-* Magnet, Gradient - 120A
+* Magnet, Gradient initial work that may be considered unsafe - 120A
 * Software - Turner concourse/waterfall (GR01)
 * RF and related - RF lab (IEO to provide room number) 
 * Website and flyer - potential designs - SG to present and discuss with all next week
@@ -43,7 +43,7 @@
 * Magnet simulation software - replacement for Opera - open-source
 * Gradient and shimming - SG
 * RF coil - move items
-* Software :: console, pypulseq, recon, UI - FID
+* Software:: console, pypulseq, recon, UI - FID
 * Create resources
 
 
