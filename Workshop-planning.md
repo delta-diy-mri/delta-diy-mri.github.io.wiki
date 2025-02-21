@@ -1,5 +1,5 @@
 # Meeting 1
-------------
+
 ## Agenda:
 
 ### Logistics
@@ -25,7 +25,7 @@
 * Volunteers
 
 # Meeting 2
-------------
+
 
 ### Logistics:
 * Workshop locations - walk through with ZM - Monday 930 at Turner concourse: (ZM/SG/IEO)
