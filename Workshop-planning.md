@@ -1,29 +1,54 @@
-## Meeting 1
+# Meeting 1
 ------------
-### Agenda:
-* Logistics
-When: 04/29 to 05/02
-Where:?
-What: Workshop instead of hackathon
-Participants: 20
+## Agenda:
+
+### Logistics
+* When: 04/29 to 05/02
+* Where:?
+* What: Workshop (instead of hackathon)
+* Goal - acquire one image of the phantom
+* Participants: 20
 
 ### Scanner
-
-* Simulation software install - SG
-* Delta DIY website - Jekyll theme - SG
+* Simulation software install - SG: done on the workstation, if possible, do it on laptop
+* Delta DIY website - Jekyll theme - SG: TBD 
 * Scanner build name - Delta 2
 
 ### Teams: 
-
-* Magnet - IEO
+* Magnet - IEO (Opera substitute) 
 * Gradient and passive shimming - SG
 * RF coil - IEO
 * Software - console, psd, recon, UI - SG/ZM
 
+### Ideas:
+* Poster(s) of what to do - ZM
+* Volunteers
 
-## Meeting 2
+# Meeting 2
+------------
 
-### Agenda:
+### Logistics:
+* Workshop locations - walk through with ZM - Monday 930 at Turner concourse: (ZM/SG/IEO)
+* Magnet, Gradient - 120A
+* Software - Turner concourse/waterfall (GR01)
+* RF and related - RF lab (IEO to provide room number) 
+* Website and flyer - potential designs - SG to present and discuss with all next week
+* Volunteers - 4 one per team + 1 for logistics; Wong, Raj, Africa DSI,  
+* Fundraising - Zaver, Barker, Van Zijl, Lu, JHTV, Ross, Morrison, SOE 
+* PR material - Tees, Stickers, Scrolls, ...
+* Budget - DELTA
+
+
+### Scanner/teams
+* Magnet simulation software - replacement for Opera - open-source
+* Gradient and shimming - SG
+* RF coil - move items
+* Software :: console, pypulseq, recon, UI - FID
+* Create resources
+
+
+
+
 
 
 
