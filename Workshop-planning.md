@@ -1,7 +1,11 @@
 # Meeting 3 - 02/28/2025
 * Flyer draft 
 ![Delta_workshop_flyer](https://github.com/user-attachments/assets/0311f4b9-6bdd-4827-890d-ff37f3e3e6cb)
-* Website template
+* Website templates
+1. https://jekyll-themes.com/CreatEDHack/2018
+2. https://jekyll-themes.com/SouthEugeneRoboticsTeam/SouthEugeneRoboticsTeam.github.io
+
+
 * Schedule day-by-day and hour-by-hour
 
 # Meeting 2 - 02/21/2025
