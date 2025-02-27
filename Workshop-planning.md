@@ -1,3 +1,9 @@
+# Meeting 3 - 02/28/2025
+* Flyer draft 
+![Delta_workshop_flyer](https://github.com/user-attachments/assets/0311f4b9-6bdd-4827-890d-ff37f3e3e6cb)
+* Website template
+* Schedule day-by-day and hour-by-hour
+
 # Meeting 2 - 02/21/2025
 
 
@@ -45,6 +51,8 @@
 ### Ideas:
 * Poster(s) of what to do - ZM
 * Volunteers
+
+
 
 
 
