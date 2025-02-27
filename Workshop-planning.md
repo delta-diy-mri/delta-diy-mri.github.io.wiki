@@ -4,6 +4,7 @@
 * Website templates
 1. https://jekyll-themes.com/CreatEDHack/2018
 2. https://jekyll-themes.com/SouthEugeneRoboticsTeam/SouthEugeneRoboticsTeam.github.io
+* AV charges - dates/times
 
 
 * Schedule day-by-day and hour-by-hour
