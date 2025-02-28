@@ -9,8 +9,17 @@
 * Schedule - SG: day-by-day and IEO: hour-by-hour
 * Budget - IEO: Scanner; ZM: Logistics
 
-* Website: SG
-* Budget, Timeline: IEO
+### Action items
+* Scanner:
+1. SG: Prescans, Z-gradient, Wiki 
+2. IEO: Mechanical housing, Delta 1 drawing, pre-workshop materials (refer Excel sheet - Delta_project_details)
+3. ZM: Phantoms (?), Pypulseq on a browser, 
+
+* Logistics:
+1. SG: Website ready, flyer print out samples (after IEO shares drawing)
+2. IEO: Delta1 - comprehensive drawing, scanner BOM budget, timeline, schedule 
+3. ZM: Logistics budget, timeline, worksheet of resources/contacts
+
 
 
 # Meeting 2 - 02/21/2025
