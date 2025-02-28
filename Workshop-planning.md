@@ -1,13 +1,13 @@
 # Meeting 3 - 02/28/2025
+* Last meeting action items - SG: Booking, flyer, themes; IEO - Magnet open source, Magnets; ZM - GitHub joining, resource listing 
 * Flyer draft 
 ![Delta_workshop_flyer](https://github.com/user-attachments/assets/0311f4b9-6bdd-4827-890d-ff37f3e3e6cb)
 * Website templates
 1. https://jekyll-themes.com/CreatEDHack/2018
 2. https://jekyll-themes.com/SouthEugeneRoboticsTeam/SouthEugeneRoboticsTeam.github.io
 * AV charges - dates/times
-
-
-* Schedule day-by-day and hour-by-hour
+* Schedule - SG: day-by-day and IEO: hour-by-hour
+* Budget - IEO: Scanner; ZM: Logistics
 
 # Meeting 2 - 02/21/2025
 
