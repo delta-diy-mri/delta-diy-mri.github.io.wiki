@@ -1,3 +1,9 @@
+# Meeting 4 - 03/04/2025
+* Phantom suite: items 1 and 2 are for 03/17 deadline, item 3 for 04/29
+1. Lauterbur phantom - 2 tubes - IEO - 1D SE; 2D radial 
+2. Relaxometry phantoms (2) - multi-tube, single tube - ZM  - 3cm. - RF-SE; 2D-SE 
+3. Later - JHU phantom: JHU letters or a mascot/logo (TBD)
+
 # Meeting 3 - 02/28/2025
 * Last meeting action items - SG: Booking, flyer, themes; IEO - Magnet open source - FreeCAD, Magnets; ZM - GitHub joining, resource listing 
 * Flyer draft - IEO image of Delta1 by next Friday (Magnet, Yoke, Pole, Gradient, Shims, RF, phantom holder, amplifiers, housing, ...)
