@@ -1,3 +1,10 @@
+# Meeting 5 - 03/07/2025
+* SG: Booking, Flyer, website: 04/15 - 3 hour job, procrastinating 
+* ZM - TODO: Update budget - https://tinyurl.com/4nt8cvh8
+* IEO - TODO: Update budget and update schedule
+* Tuesday next meeting - WhatsApp text from ZM 
+* Phantoms - to be tabled later 
+
 # Meeting 4 - 03/04/2025
 * Phantom suite: items 1 and 2 are for 03/17 deadline, item 3 for 04/29
 1. Lauterbur phantom - 2 tubes - IEO - 1D SE; 2D radial 
