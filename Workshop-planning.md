@@ -5,9 +5,9 @@
 * Manuals for each team/session A - sim/design, B - build needs to be prepared
 * Who does what? 
 1. IEO: Design and simulation - Magnet, RF; Build - Magnet, gradient, shims, RF
-2. SG: Design and simulation - Gradient, Shims; SW integration - Pulse sequence programming, recon, Console, scanner calibration, first image scans
-3. ZM: Phantoms
-4. AS: 
+2. SG: Design and simulation - Gradient, Shims; SW integration - Pulse sequence programming, recon, Console, scanner calibration, first image scans, Dev. environment
+3. ZM: Phantoms, SW environment setup --> vm using vagrant, pictures, 
+4. AS: SW environment setup --> vm using vagrant, social media updates, 
 * Pre-workshop materials -- GitHub Wiki --> Day1.Session1
 * Send PDFs via email - first workshop!
 
