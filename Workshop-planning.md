@@ -1,3 +1,17 @@
+# Meeting 6 - 03/14/2025
+* Session 1 - all 
+* Sessions 2/3 - Break (RF lab access)
+* Session 4 - EOD sync 
+* Manuals for each team/session A - sim/design, B - build needs to be prepared
+* Who does what? 
+1. IEO: Design and simulation - Magnet, RF; Build - Magnet, gradient, shims, RF
+2. SG: Design and simulation - Gradient, Shims; SW integration - Pulse sequence programming, recon, Console, scanner calibration, first image scans
+3. ZM: Phantoms
+4. AS: 
+* Pre-workshop materials -- GitHub Wiki --> Day1.Session1
+* Send PDFs via email - first workshop!
+
+
 # Meeting 5 - 03/07/2025
 * SG: Booking, Flyer, website: 04/15 - 3 hour job, procrastinating 
 * ZM - TODO: Update budget - https://tinyurl.com/4nt8cvh8
