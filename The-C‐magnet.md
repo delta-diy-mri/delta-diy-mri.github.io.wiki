@@ -49,5 +49,10 @@
 ## Day 2 session 4: RF test and Buffer time for earlier experiments (_Interaction with RF and Software teams_)
 * Test RF coil integration in the magnet for a large phantom - frequency finder, FID and SE 
 * Refer to RF and Software teams' wiki pages for material
+---------------------------------------------------------
 
+## Day 3 sessions 1 - 4:
+* All teams integration
+* Subsystem wise debugging 
+* Participants whose systems are working perfectly - improve wiki and workshop GitHub
 
