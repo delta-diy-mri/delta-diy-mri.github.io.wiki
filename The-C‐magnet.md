@@ -51,8 +51,13 @@
 * Refer to RF and Software teams' wiki pages for material
 ---------------------------------------------------------
 
-## Day 3 sessions 1 - 4:
+## Day 3 sessions 1 - 3:
 * All teams integration
 * Subsystem wise debugging 
 * Participants whose systems are working perfectly - improve wiki and workshop GitHub
+
+## Day 3 session 4: Wrap up
+* Winners' announcement
+* Next steps discussion
+* Hopkins community creation
 
