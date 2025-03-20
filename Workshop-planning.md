@@ -1,3 +1,21 @@
+# Meeting 7 - 03/21/2025
+* Teams 18 participants - excel sheet imr 
+* Pre-workshop materials
+1. Development environment: SG
+2. Xometry order: IEO
+3. Wiki fill out: all
+4. Magnet, RF: IEO
+5. Gradient and shim SW: SG
+6. Gradient and shim HW : IEO
+7. Pulse sequence programming, Marcos setup and console: SG
+8. Link QA MRI materials to all Wiki pages: ZM
+* Logistics:
+1. Food: ZM
+2. 3D printed scanner models: IEO need 25 quantity - need to check design for balancing quality and material
+3. T-shirts - sizes, cost and timeline: ZM
+4. One simple relaxometry phantom: ZM 
+5. Co-ordination with Jordan/accounts payable: SG
+
 # Meeting 6 - 03/14/2025
 * Session 1 - all 
 * Sessions 2/3 - Break (RF lab access)
