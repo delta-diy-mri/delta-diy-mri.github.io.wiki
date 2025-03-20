@@ -1,5 +1,7 @@
-# About Pypulseq
+# Pypulseq
 
-# About Marcos
+# Marcos
 
-# About the new interpreter
+# New flocra interpreter
+
+# mri4all console - branch 
