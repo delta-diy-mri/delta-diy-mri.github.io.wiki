@@ -1,4 +1,5 @@
 # Meeting 7 - 03/21/2025
+:mega: Flyer shared with PIs on Friday evening, announced via mail server through Peggy (thanks ZM 👏 ) on Monday morning. Sold out by noon!
 * Teams 18 participants - excel sheet imr 
 * Pre-workshop materials
 1. Development environment: SG
@@ -15,10 +16,16 @@
 3. T-shirts - sizes, cost and timeline: ZM
 4. One simple relaxometry phantom: ZM 
 5. Co-ordination with Jordan/accounts payable: SG
+Updated flyer below:
+![image](https://github.com/user-attachments/assets/92855118-23de-4019-9cd9-de6ae6f66448)
+
+[Delta_workshop_flyer.pdf](https://github.com/user-attachments/files/19361793/Delta_workshop_flyer.pdf)
 
 # Meeting 6 - 03/14/2025
 * Session 1 - all 
 * Sessions 2/3 - Break (RF lab access)
+
+
 * Session 4 - EOD sync 
 * Manuals for each team/session A - sim/design, B - build needs to be prepared
 * Who does what? 
