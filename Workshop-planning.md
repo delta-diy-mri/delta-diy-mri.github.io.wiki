@@ -1,22 +1,23 @@
 # Meeting 7 - 03/21/2025
 :mega: Flyer shared with PIs on Friday evening, announced via mail server through Peggy (thanks ZM 👏 ) on Monday morning. Sold out by noon!
-* Teams 18 participants - excel sheet imr 
-* Pre-workshop materials
-1. Development environment: SG
-2. Xometry order: IEO
+
+## Teams 18 participants - excel sheet imr 
+## Pre-workshop materials
+1. Development environment: SG - **TIME CRITICAL**
+2. Xometry order: IEO - **TIME CRITICAL**
 3. Wiki fill out: all
 4. Magnet, RF: IEO
 5. Gradient and shim SW: SG
 6. Gradient and shim HW : IEO
 7. Pulse sequence programming, Marcos setup and console: SG
 8. Link QA MRI materials to all Wiki pages: ZM
-* Logistics:
+## Logistics:
 1. Food: ZM
 2. 3D printed scanner models: IEO need 25 quantity - need to check design for balancing quality and material
 3. T-shirts - sizes, cost and timeline: ZM
 4. One simple relaxometry phantom: ZM 
 5. Co-ordination with Jordan/accounts payable: SG
-Updated flyer below:
+## Updated flyer below:
 ![image](https://github.com/user-attachments/assets/92855118-23de-4019-9cd9-de6ae6f66448)
 
 [Delta_workshop_flyer.pdf](https://github.com/user-attachments/files/19361793/Delta_workshop_flyer.pdf)
