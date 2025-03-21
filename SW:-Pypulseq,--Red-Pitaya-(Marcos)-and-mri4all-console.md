@@ -1,7 +1,20 @@
-# Pypulseq
+# Scanner software
 
-# Marcos
+## Pypulseq - example sequences
 
-# New flocra interpreter
+## Marcos - overview 
 
-# mri4all console - branch 
+## New flocra interpreter
+
+## mri4all console - branch 
+
+## Pulse sequences for this workshop
+
+### Adjust frequency (SNR)
+
+### RF Spin echo
+
+### 1D Spin echo
+
+### 2D Spin echo
+
