@@ -1,4 +1,4 @@
-# Design, simulation and building planar gradients and associated shims
+# Design, simulation and construction of planar gradients and associated shims
 
  
 ## Gradient coil design 
