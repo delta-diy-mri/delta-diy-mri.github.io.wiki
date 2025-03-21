@@ -2,6 +2,13 @@
 :mega: Flyer shared with PIs on Friday evening, announced via mail server through Peggy (thanks ZM 👏 ) on Monday morning. Sold out by noon!
 
 ## Teams 18 participants - excel sheet imr 
+1. Sorted the participants to four teams
+2. Email needs to go out --> ZM by next Friday 03/28/2025
+3. T-shirt size 
+4. 3D prints - 25 
+5. Amazon cart - next Tuesday 03/25
+6. Logo - TODO 
+
 ## Pre-workshop materials
 1. Development environment: SG - **TIME CRITICAL**
 2. Xometry order: IEO - **TIME CRITICAL**
@@ -11,6 +18,9 @@
 6. Gradient and shim HW : IEO
 7. Pulse sequence programming, Marcos setup and console: SG
 8. Link QA MRI materials to all Wiki pages: ZM
+9. Aluminum shield - IEO 
+10. Power cable for NUC, Keyboards (2), Mice (2), Monitor (1) - small 
+
 ## Logistics:
 1. Food: ZM
 2. 3D printed scanner models: IEO need 25 quantity - need to check design for balancing quality and material
