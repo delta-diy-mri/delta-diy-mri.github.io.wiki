@@ -1,7 +1,7 @@
-# Design, simulation and building planar gradients
+# Design, simulation and building planar gradients and associated shims
 
  
-## Gradient coil design - 
+## Gradient coil design 
 
 
 ## Passive shim design 
