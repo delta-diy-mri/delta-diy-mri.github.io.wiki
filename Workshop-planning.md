@@ -11,7 +11,7 @@
 
 ## Pre-workshop materials
 1. Development environment: SG - **TIME CRITICAL**
-2. Xometry order: IEO - **TIME CRITICAL**
+2. Xometry order: IEO - Order initiated
 3. Wiki fill out: all
 4. Magnet, RF: IEO
 5. Gradient and shim SW: SG
