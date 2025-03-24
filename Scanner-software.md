@@ -1,5 +1,3 @@
-# Scanner software
-
 ## Pypulseq - example sequences
 
 ## Marcos - overview 
