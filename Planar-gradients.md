@@ -13,6 +13,8 @@ The `amri_design_planar_gradient_coil.py` script is the core of this project, im
 2. **Define Target Gradient Field**:
     - The desired gradient field parameters (e.g., maximum gradient strength, direction, and linearity) are specified. These parameters guide the coil design process.
 
+![Target_field](https://github.com/user-attachments/assets/55ce1e45-58d3-4dc5-b555-a5fc5ed6c592)
+
 3. **Generate Sensors and Target Field**:
     - A grid of virtual sensors is created to evaluate the magnetic field. The target field is defined based on the desired gradient specifications.
 
@@ -20,21 +22,35 @@ The `amri_design_planar_gradient_coil.py` script is the core of this project, im
     - A `PlanarGradientCoil` object is instantiated with parameters such as coil radius, current, mesh resolution, and physical dimensions.
 
 5. **Optimization Problem Setup**:
-    - The optimization problem is formulated to minimize the difference between the generated and target magnetic fields. Constraints such as linearity and physical limitations are included.
+    - The optimization problem is formulated to minimize the difference between the generated and target magnetic fields. Constraints such as linearity and physical limitations are included. This is based on the design of the initial current density that can be estimated using a stream function approach.
+![Stream_function_optimized](https://github.com/user-attachments/assets/89e3cc52-5e21-4886-90e6-02a673bb5bfe)
+
 
 6. **Optimization Execution**:
     - Two optimization methods are supported:
       - **Scipy Optimization**: Uses `L-BFGS-B` for gradient-based optimization.
-      - **Pymoo Genetic Algorithm**: Employs a multi-objective genetic algorithm for more complex scenarios.
+      - **Pymoo Genetic Algorithm**: Employs a multi-objective genetic algorithm for more complex scenarios. We are only using this method for now, to avoid challenges related to local minima.
+
 
 7. **Solution Selection**:
-    - If multiple solutions are found, the best one is selected based on the optimization objectives.
+    - If multiple solutions are found, the best one is selected based on the optimization objectives based on the solution that has the least cost of the objectives. Here is an example of the contour plots of the stream function that will deliver the gradient field required.
+![Contour_diagram_coils](https://github.com/user-attachments/assets/3bdd8e8e-dc4b-4ad0-adac-b4265a6cdf4f)
+
 
 8. **Visualization**:
     - The resulting coil patterns and magnetic fields are visualized using 3D scatter plots and contour plots.
 
+![Complete_gradient_coils](https://github.com/user-attachments/assets/799ad3f7-f4a1-4c1b-9cda-ecc4b3b0adac)
+
+![Field_acheived](https://github.com/user-attachments/assets/1cf2aae1-bd0e-46c4-9294-cd5ecd32ff66)
+
+
 9. **Save Results**:
     - The optimized stream function and coil patterns are saved for future use.
+
+10. **Limitations**:
+We have not included the z-gradient and the shielding for these planar gradients yet.
+
 
 ### Example Workflow
 
