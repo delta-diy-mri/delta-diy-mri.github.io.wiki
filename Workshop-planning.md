@@ -1,3 +1,35 @@
+# Meeting 8 - 03/28/2025
+
+## Logistics
+1. T-shirts: size and number needs to be finalized on Tuesday 
+2. Food - communicate to Jordan and figure receipts related to coffee: SG
+3. Teams channel - get started 
+
+
+## Scanner related
+### Time-critical
+1. SW setup deadline - 04/10: a demo to ZM and AS
+2. Xometry - update by EOD - IEO
+3. Magnet Jig - IEO
+
+### Second-level
+1. Wiki: SG - Gradient, shims, software (including field mapping)  - 04/15 
+2. Wiki: IEO - Magnet and field mapping (hw), RF and holder - 04/15
+3. Wiki: ZM - MR Q/A, a critical review with posts as issues - 04/20 
+4. Wiki: AS - MR Q/A - 04/20 
+5. VM setup and teething issues: SG demo session time/day to be planned (tentative - last week of April)
+6. Relaxometry phantom: ZM - 04/01 
+
+### Third level 
+1. Website - load: SG
+
+### Social - AS
+1. Website - TODO: SG
+2. Linkedin - ZM to create
+3. X - mri4all handle 
+4. Content moderator - ZM
+5. Announcements in the workshop - opening remarks - Zaver; daily reminder 
+
 # Meeting 7 - 03/21/2025
 :mega: Flyer shared with PIs on Friday evening, announced via mail server through Peggy (thanks ZM 👏 ) on Monday morning. Sold out by noon!
 
