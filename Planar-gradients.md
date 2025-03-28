@@ -40,8 +40,11 @@ The `amri_design_planar_gradient_coil.py` script is the core of this project, im
 8. **Visualization**:
     - The resulting coil patterns and magnetic fields are visualized using 3D scatter plots and contour plots.
 
+   a. **X Gradient Coil**
 
 ![Coil_pattern_X_top_plate](https://github.com/user-attachments/assets/75afb981-604b-4612-ad04-d97ea07cec63)
+
+   b.**Z Gradient Coil**
 
 ![Field_acheived](https://github.com/user-attachments/assets/1cf2aae1-bd0e-46c4-9294-cd5ecd32ff66)
 
