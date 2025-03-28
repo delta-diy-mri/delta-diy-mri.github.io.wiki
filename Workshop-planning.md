@@ -2,6 +2,9 @@
 1. Work so far - Games, Class demo 01/27 
 2. DIY workshop - evaluation, addition to Teams channel, *05/05 - 05/07*; Joe likely to attend --> email; 
 3. DELTA symposium - 05/01 - material by end of day 
+4. Knowledge gains - in each of the four areas
+5. Did the group produce the MRI as desired as part of a rubric?
+6. Will all work products - reproducibility/success - criteria? 
 
 
 # Meeting 8 - 03/28/2025
