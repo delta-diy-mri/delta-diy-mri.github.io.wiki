@@ -1,9 +1,16 @@
+# Meeting 9 - 03/28/2025 [School of education]
+1. Work so far - Games, Class demo 01/27 
+2. DIY workshop - evaluation, addition to Teams channel, *05/05 - 05/07*; Joe likely to attend --> email; 
+3. DELTA symposium - 05/01 - material by end of day 
+
+
 # Meeting 8 - 03/28/2025
 
 ## Logistics
 1. T-shirts: size and number needs to be finalized on Tuesday 
 2. Food - communicate to Jordan and figure receipts related to coffee: SG
 3. Teams channel - get started 
+4
 
 
 ## Scanner related
