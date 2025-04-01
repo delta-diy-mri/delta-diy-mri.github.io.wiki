@@ -3,7 +3,20 @@
 ## GitHub account 
 
 ## VS Code:
-1. [VS Code apps](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment)
+1. Install VS Code from [here](https://code.visualstudio.com/download)
+2. Make sure you have git installed on VS Code - listed under "Source Code" (Ctrl + Shift + G)
+3. Install the apps listed here [VS Code apps](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment). For ready reference:
+- [ ] Remote – SSH 
+- [ ] Remote – SSH: Editing Configuration Files
+- [ ] Remote Explorer
+- [ ] Python 
+- [ ] Pylance
+- [ ] Git Graph 
+- [ ] Code Spell Checker
+- [ ] Pretty_imports
+- [ ] GitHub copilot
+- [ ] GitHub Actions 
+- [ ] Link GitHub Issues
 
 ## Virtual Machine using vagrant 
 
