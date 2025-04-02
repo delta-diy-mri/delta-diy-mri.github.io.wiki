@@ -20,7 +20,11 @@
 
 For more info, visit [VS Code apps from mri4all](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment). 
 
+
 ## Virtual Machine using vagrant 
+
+## Set up of Redpitaya as a spectrometer
+Please check out my Wiki page on the mri4all console repo on this [topic](https://github.com/mri4all/console/wiki/Setting-up-the-Red-Pitaya-board)
 
 ## Contribution guidelines
 
