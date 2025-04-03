@@ -25,7 +25,8 @@ For more info, visit [VS Code apps from mri4all](https://github.com/mri4all/cons
 
 ## Set up of Redpitaya as a spectrometer
 Please check out my Wiki page on the mri4all console repo on this [topic](https://github.com/mri4all/console/wiki/Setting-up-the-Red-Pitaya-board)
-Some troubleshooting tips:
+
+## Some troubleshooting tips:
 1. If the Redpitaya does not connect to the computer on a Ubuntu system, please change the IPv4 settings to "Share with other computers" as in the screenshot below
 
 <div align="center">
@@ -33,15 +34,15 @@ Some troubleshooting tips:
 </div>
 
 2. Once the Redpitaya is connected and you don't see the acquisition or reconstruction services getting started, then:\
-a. Copy-paste the two service files  /opt/mri4all/console/installation/mri4all_acq.service  and /opt/mri4all/console/installation/mri4all_recon.service to /etc/systemd/system
+     a. Copy-paste the two service files  /opt/mri4all/console/installation/mri4all_acq.service  and /opt/mri4all/console/installation/mri4all_recon.service to /etc/systemd/system
 
-b. edit the /etc/sudoers file to include\
+     b. edit the /etc/sudoers file to include\
 `
 mri4all ALL=(root) NOPASSWD: /bin/systemctl --no-block start mri4all_acq, /bin/systemctl --no-block stop mri4all_acq, /bin/systemctl --no-block restart mri4all_acq, /bin/systemctl --no-block kill mri4all_acq, /bin/systemctl --no-block status mri4all_acq
 mri4all ALL=(root) NOPASSWD: /bin/systemctl --no-block start mri4all_recon, /bin/systemctl --no-block stop mri4all_recon, /bin/systemctl --no-block restart mri4all_recon, /bin/systemctl --no-block kill mri4all_recon, /bin/systemctl --no-block status mri4all_recon
 `
 \
-c. To edit the sudoers file you need to have superuser previleges, and then you can use the command: \
+     c. To edit the sudoers file you need to have superuser previleges, and then you can use the command: \
 ` sudo visudo`
 
 ## Contribution guidelines
