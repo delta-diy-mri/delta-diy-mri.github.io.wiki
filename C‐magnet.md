@@ -7,9 +7,13 @@
 A C-shaped permanent magnet was designed to generate 0.38T from two N52 permanent magnet discs, 8 inches in diameter and 2 inches in thickness, held 9.8 cm apart by AISI 1018 steel yoke, which also serves as a flux return path for the magnetic field. The design also constitutes two pole pieces mounted on the magnets to focus the magnetic field.
 
 The design was done in SolidWorks, and the magnetic field was simulated in Opera Simulia
+![b0 design and simulation](https://github.com/user-attachments/assets/54089f99-de33-461d-930f-776c21378b90)
+
 
 1. Design half of the system
+
 2. Save as a step file
+
 3. Export the step file to Opera.
 
 ## Magnet - construction 
