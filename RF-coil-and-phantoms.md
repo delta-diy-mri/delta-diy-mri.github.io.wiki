@@ -8,8 +8,10 @@ The RF is a single channel Tx/Rx  single layer solenoid, 5.4cm diameter, 9cm lon
 
 ## Building the RF coil
 1. wind the wire on the RF wire groove.
+
 2. Determine the inductance
    a). measure with LCR meter
+
    b). Calculate inductance ![image](https://github.com/user-attachments/assets/671ce200-d01f-4bc4-a357-cb419be60d27)
 
 
