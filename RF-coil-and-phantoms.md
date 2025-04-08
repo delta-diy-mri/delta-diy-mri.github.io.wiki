@@ -7,16 +7,21 @@ The RF is a single channel Tx/Rx  single layer solenoid, 5.4cm diameter, 9cm lon
 
 
 ## Building the RF coil
-1. wind the wire on the RF wire groove.
+1. Wind the wire on the RF wire groove.
 
 2. Determine the inductance
-   a). measure with LCR meter
+   a). Measure with LCR meter
 
-   b). Calculate inductance ![image](https://github.com/user-attachments/assets/671ce200-d01f-4bc4-a357-cb419be60d27)
+   b). Calculate inductance![image](https://github.com/user-attachments/assets/671ce200-d01f-4bc4-a357-cb419be60d27), where l is the length,N is the number of turns, and A is the cross-sectional area.
+
+3. Determine the tuning and matching capacitance
+4. Solder the capacitors.
 
 
 ## Characterizing the RF coil outside and inside the magnet
 
+1. Load the coil, tune and match the desired frequency and impedance, checking the VNA output.
+2. Position the RF coil at the isocenter, re-tune and match the Larmor frequency and impedance using the VNA( the RF shiled causes a sihift in tuning frequency).
 
 # Phantoms 
 ## 3D printed
