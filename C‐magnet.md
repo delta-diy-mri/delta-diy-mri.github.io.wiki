@@ -8,6 +8,10 @@ A C-shaped permanent magnet was designed to generate 0.38T from two N52 permanen
 
 The design was done in SolidWorks, and the magnetic field was simulated in Opera Simulia
 
+1. Design half of the system
+2. Save as a step file
+3. Export the step file to Opera.
+
 ## Magnet - construction 
 
 upload the assembly video
