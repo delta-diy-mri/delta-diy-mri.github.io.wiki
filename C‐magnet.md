@@ -7,6 +7,7 @@ The design was done in SolidWorks, and the magnetic field was simulated in Opera
 
 ## Magnet - construction 
 
+upload the assembly video
 
 
 ## Field mapping robot - overview and use 
