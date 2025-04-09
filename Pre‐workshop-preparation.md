@@ -23,6 +23,8 @@ For more info, visit [VS Code apps from mri4all](https://github.com/mri4all/cons
 
 ## Virtual Machine using vagrant 
 
+For further information, please also refer to my Wiki page on setting up the [vagrant virtual machine](https://github.com/imr-framework/vs-tabletop/wiki/Virtual-Machine-with-Vagrant) 
+
 ## Set up of Redpitaya as a spectrometer
 Please check out my Wiki page on the mri4all console repo on this [topic](https://github.com/mri4all/console/wiki/Setting-up-the-Red-Pitaya-board)
 
