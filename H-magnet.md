@@ -10,3 +10,5 @@ The design, simulation, and optimisation can also be done in Opera Simulia.
 
 
 ## Magnet - construction 
+![Bat assem 1](https://github.com/user-attachments/assets/35e2a711-411b-449b-af65-998f41855024)
+
