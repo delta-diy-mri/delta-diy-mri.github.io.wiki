@@ -10,8 +10,56 @@ The design, simulation, and optimisation can also be done in Opera Simulia.
 
 
 ## Magnet - construction 
+     Assembly 1
 ![Bat assem 1](https://github.com/user-attachments/assets/35e2a711-411b-449b-af65-998f41855024)
 
 Slide the pole to the top of the magnet using a jig. with the flat surface of the of the pole pies to the magnet surface
 
 Align the edge of the magnet to the edge of the pole piece  using a mallet 
+
+     Assembly 2
+
+![bat assem 2](https://github.com/user-attachments/assets/73eb9c6e-f128-4714-878e-4eeb619a4ec4)
+
+Slide the second magnet to the lower surface of the horizontal yoke using the jig.
+
+align the magnet to the circular extrusion of the yoke.
+
+    Assembly 3
+![bat assem 3](https://github.com/user-attachments/assets/93e6b89b-a119-4789-ab54-e17da12c9aff)
+
+Slide the third magnet onto the magnet surface in assembly 2
+
+Align the edges of the magnets
+
+    Assembly 4
+
+![bat assem 4](https://github.com/user-attachments/assets/ed4870e3-6b06-4d23-95c1-451c51ebc16f)
+
+Slide assembly 1 to assembly 3, with the pole piece on top
+
+align the edges of the magnets
+
+    Assembly 5
+
+![bat assem 5 png](https://github.com/user-attachments/assets/9a8cd920-cde7-4997-aab9-5f194c68ea09)
+
+Restrain one section of the assembly to the jig, and place a 9cm cube block at the surface of the pole piece.
+
+Restrain the second section of the assembly to the electric winch.
+
+move the section restrained to the winch to the wooden cube.
+
+    Assembly 6
+
+![bat assem 6 png](https://github.com/user-attachments/assets/b21fdd03-f47b-4ae1-ac45-bd4be50857f1)
+
+Insert the aluminum alignment cylinders, and restrain assembly 6 to the jig using straps
+
+Restrain the vertical yoke the winch, and move it closer to the assembly.
+
+Repeat the procedure for the second vertical yoke. 
+
+    Assembly 7
+
+![WhatsApp Image 2025-04-10 at 11 48 47_af93d215](https://github.com/user-attachments/assets/45816d51-97a0-47a6-970f-8b815f38683f)
