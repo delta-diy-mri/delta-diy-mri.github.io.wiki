@@ -12,3 +12,6 @@ The design, simulation, and optimisation can also be done in Opera Simulia.
 ## Magnet - construction 
 ![Bat assem 1](https://github.com/user-attachments/assets/35e2a711-411b-449b-af65-998f41855024)
 
+Slide the pole to the top of the magnet using a jig. with the flat surface of the of the pole pies to the magnet surface
+
+Align the edge of the magnet to the edge of the pole piece  using a mallet 
