@@ -1,4 +1,4 @@
-# Meeting 10 - 04/11/20225
+# Meeting 10 - 04/11/2025
 1. Work so far - 
 * SG - Env, Wiki, Gradients prints G-code
 * IEO - Material on C-magnet, H-magnet --> 2 parameters changes within Opera, Jig, solidworks - files 
