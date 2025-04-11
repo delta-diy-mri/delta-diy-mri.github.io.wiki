@@ -1,7 +1,7 @@
 # Meeting 10 - 04/11/20225
 1. Work so far - 
 * SG - Env, Wiki, Gradients prints G-code
-* IEO - Material on C-magnet, H-magnet --> 2 parameters changes within Opera
+* IEO - Material on C-magnet, H-magnet --> 2 parameters changes within Opera, Jig 
 * ZM - Q/A MRI, Post on Teams - VS Games link, 
 * AS - Wiki on this workshop - did not make sense, too confusing, tricky to follow
 * Logistics - T-shirts, 3D printed scanner - IEO, Food, Jordan Meeting - SG to schedule and inform
