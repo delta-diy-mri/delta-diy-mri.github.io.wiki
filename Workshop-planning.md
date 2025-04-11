@@ -2,8 +2,8 @@
 1. Work so far - 
 * SG - Env, Wiki, Gradients prints G-code
 * IEO - Material on C-magnet, H-magnet --> 2 parameters changes within Opera, Jig 
-* ZM - Q/A MRI, Post on Teams - VS Games link, 
-* AS - Wiki on this workshop - did not make sense, too confusing, tricky to follow
+* ZM - Q/A MRI, Post on Teams - VS Games link, Slides review and decluttering
+* AS - Wiki on this workshop - did not make sense, too confusing, tricky to follow, slides review and decluttering
 * Logistics - T-shirts, 3D printed scanner - IEO, Food, Jordan Meeting - SG to schedule and inform
 
 2. Sprints - Tuesdays/Fridays
