@@ -5,6 +5,7 @@
 * ZM - Q/A MRI, Post on Teams - VS Games link, Slides review and decluttering
 * AS - Wiki on this workshop - did not make sense, too confusing, tricky to follow, slides review and decluttering
 * Logistics - T-shirts, 3D printed scanner - IEO, Food, Jordan Meeting - SG to schedule and inform
+* A3 poster contents - ZM and AS will suggest bullets
 
 2. Sprints - Tuesdays/Fridays
 12 to 2 PM
