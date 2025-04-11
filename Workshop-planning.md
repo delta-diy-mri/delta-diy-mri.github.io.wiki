@@ -1,3 +1,17 @@
+# Meeting 10 - 04/11/20225
+1. Work so far - 
+* SG - Env, Wiki, Gradients prints G-code
+* IEO - Material on C-magnet, H-magnet --> 2 parameters changes within Opera
+* ZM - Q/A MRI, Post on Teams - VS Games link, 
+* AS - Wiki on this workshop - did not make sense, too confusing, tricky to follow
+* Logistics - T-shirts, 3D printed scanner - IEO, Food, Jordan Meeting - SG to schedule and inform
+
+2. Sprints - Tuesdays/Fridays
+12 to 2 PM
+
+3. 04/21 --> Week for demo to ZM/AS
+
+
 # Meeting 9 - 03/28/2025 [School of education]
 1. Work so far - Games, Class demo 01/27 
 2. DIY workshop - evaluation, addition to Teams channel, *05/05 - 05/07*; Joe likely to attend --> email; 
