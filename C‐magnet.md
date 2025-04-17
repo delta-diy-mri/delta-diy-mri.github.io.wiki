@@ -35,3 +35,6 @@ Move the probe backwards by half the length of the x-axis of the target volume t
 Set the dimensions (X, Y, Z) and the resolution of the desired volume to be measured.
 
 Start the measurements.  
+
+Resources:
+1) https://mriquestions.com/types-of-magnets.html
