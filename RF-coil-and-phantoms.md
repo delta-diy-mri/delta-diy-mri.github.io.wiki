@@ -31,3 +31,7 @@ The RF is a single channel Tx/Rx  single layer solenoid, 5.4cm diameter, 9cm lon
 ## Relaxometry phantoms
 * Concepts - SG
 * Design and build - ZM
+
+Resources:
+
+1) https://mriquestions.com/rf-coil-functions.html
