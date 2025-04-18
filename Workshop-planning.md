@@ -1,3 +1,10 @@
+# Meeting 11 - 04/18/2025
+1. Work so far
+* SG - Env set, needs to be tested on AS/ZM laptops, screenshots; * Wiki - software sequence examples - Monday screenshots *; G-code given; Food - Go but needs to be ordered Monday, T-shirts - Ivan to follow up with Jordan about the cart - informed earlier; 
+* ZM — Some Wiki pages are pending, and more resources will be added. On Monday, test out the Pypulseq PowerPoint. Review the A3 posters—AS will participate; SG will remind. 
+* IEO - Did not attend - exams/daughter sick
+
+
 # Meeting 10 - 04/11/2025
 1. Work so far - 
 * SG - Env, Wiki, Gradients prints G-code
