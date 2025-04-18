@@ -37,4 +37,5 @@ Set the dimensions (X, Y, Z) and the resolution of the desired volume to be meas
 Start the measurements.  
 
 Resources:
-1) https://mriquestions.com/types-of-magnets.html
+1) [MRI Q & A](https://mriquestions.com/types-of-magnets.html)
+2) [Our article on field mapping robot](https://iopscience.iop.org/article/10.1088/1361-6501/adbb09/meta)
