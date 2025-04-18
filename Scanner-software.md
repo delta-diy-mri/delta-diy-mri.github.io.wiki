@@ -3,7 +3,7 @@
 If you are new to Pypulseq, don't worry. We will have some introductory slides in the workshop. You can get started with Pypulseq using ChatGPT, Google Colab, or download the package itself.
 For how to use [ChatGPT](https://chatgpt.com/), use the prompt below to test it out:
 
-<code>Write a Gradient Recalled Echo Pulse Sequence using imrframework's Pypulseq library for a total duration of 3 minutes and an in-plane resolution of 1 millimeter <code>
+<code>Write a Gradient Recalled Echo Pulse Sequence using imrframework's Pypulseq library for a total duration of 3 minutes and an in-plane resolution of 1 millimeter<code>
 
 For trying the Google Colab and IDE scripting modes, visit our [Pypulseq's GitHub site](https://github.com/imr-framework/pypulseq)
 
