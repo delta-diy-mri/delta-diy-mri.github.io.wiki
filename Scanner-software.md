@@ -1,10 +1,10 @@
 ## Pypulseq - example sequences
 
-## Marcos - overview 
+## Marcos - overview - link to Vlad's repo
 
-## New flocra interpreter
+## New flocra interpreter - link to Sairam's fork
 
-## mri4all console - branch 
+## mri4all console - branch  - link to Sairam's fork
 
 ## Pulse sequences for this workshop
 
