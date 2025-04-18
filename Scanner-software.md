@@ -7,7 +7,7 @@ For how to use [ChatGPT](https://chatgpt.com/), use the prompt below to test it 
 
 For trying the Google Colab and IDE scripting modes, visit our [Pypulseq's GitHub site](https://github.com/imr-framework/pypulseq)
 
-## New flocra interpreter - link to Sairam's fork
+## New flocra interpreter 
 We have updated the way Pypulseq talks to the spectrometer (RedPitaya) and that is the [code base](https://github.com/sairamgeethanath/console) we will use for the workshop. The particular file to look into, if you are interested is the <code>console/external/flocra_pulseq/interpreter_pp.py <code>
 
 ## mri4all console - branch  - link to Sairam's fork
