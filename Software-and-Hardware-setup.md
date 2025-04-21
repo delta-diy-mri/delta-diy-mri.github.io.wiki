@@ -1,8 +1,9 @@
-# Software - SG
+# Software - Contact sairam.geethanath@jhu.edu for help
 
-## GitHub account 
+## Step 1:  GitHub account 
+If you do not have a GitHub account, please create one by visiting the [GitHub page](https://github.com/).
 
-## VS Code:
+## Step 2: VS Code:
 1. Install VS Code from [here](https://code.visualstudio.com/download)
 2. Make sure you have git installed on VS Code - listed under "Source Code" (Ctrl + Shift + G)
 3. Install the apps listed below. 
@@ -21,9 +22,27 @@
 For more info, visit [VS Code apps from mri4all](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment). 
 
 
-## Virtual Machine using vagrant 
+## Step 3: Virtual Machine using vagrant 
+a. Download and install vagrant from [here](https://developer.hashicorp.com/vagrant/install?ajs_aid=7864bc42-0569-460f-8440-cf18d3355d73&product_intent=vagrant) for your operating system.
+
+b. Download and install virtualbox from [here](https://www.virtualbox.org/wiki/Downloads) for your operating system.
 
 For further information, please also refer to my Wiki page on setting up the [vagrant virtual machine](https://github.com/imr-framework/vs-tabletop/wiki/Virtual-Machine-with-Vagrant) 
+
+## Step 4: Download the console fork from the [workshop branch](https://github.com/sairamgeethanath/console/tree/workshop_2025)
+In particular, we will be using the Installation folder in subsequent steps
+
+## Step 5: Install the VM  - abridged from the mri4all console page [here](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment)
+a. Create folder for MRI4ALL VM, e.g. C:\mri4all
+
+b. Download the files "Vagrantfile" and "install.sh" from the MRI4ALL console repository (https://github.com/mri4all/console/tree/main/installation) and copy them into folder (Note:: Make sure that the browser does not add any extension to the file "Vagrantfile")
+
+c. Open a command shell and go to the folder (e.g., cd C:\mri4all)
+
+d. Create the virtual machine by calling “vagrant up”. This process will take several minutes (~ 5 minutes). You will see the output from the installation process in the command shell. When done, you will see "Installation complete.".
+
+e. You can stop the virtual machine with "vagrant halt", restart it with "vagrant up", and get an SSH shell with "vagrant ssh". The VM can be deleted with "vagrant destroy".
+
 
 ## Set up of Redpitaya as a spectrometer
 Please check out my Wiki page on the mri4all console repo on this [topic](https://github.com/mri4all/console/wiki/Setting-up-the-Red-Pitaya-board)
