@@ -16,7 +16,9 @@ Nails
 
 Electric drill
 
+3D printer
 
+PLA
 
 
 ## Pictures of relevant items
