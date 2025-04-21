@@ -8,5 +8,11 @@ yoke and pole piece Steel fabrication:    xometry   $2,750.34
 
 elctric winch 
 
+wood :  home depot
+
+Table saw
+
+
+
 
 Pictures of relevant items
