@@ -36,7 +36,7 @@ In particular, we will be using the Installation folder in subsequent steps
 ## Step 5: Install the VM  - abridged from the mri4all console page [here](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment)
 a. Create folder for MRI4ALL VM, e.g. C:\mri4all
 
-b. Download the files "Vagrantfile" and "install.sh" from the MRI4ALL console repository (https://github.com/mri4all/console/tree/main/installation) and copy them into folder (Note:: Make sure that the browser does not add any extension to the file "Vagrantfile")
+b. Download the files "Vagrantfile" and "install.sh" from the MRI4ALL console repository (/console/tree/main/installation) and copy them into folder (Note:: Make sure that the browser does not add any extension to the file "Vagrantfile")
 
 c. Open a command shell and go to the folder (e.g., cd C:\mri4all)
 
