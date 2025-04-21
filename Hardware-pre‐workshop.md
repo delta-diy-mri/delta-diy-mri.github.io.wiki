@@ -12,6 +12,10 @@ wood :  home depot
 
 Table saw
 
+Nails
+
+Electric drill
+
 
 
 
