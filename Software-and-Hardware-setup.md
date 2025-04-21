@@ -33,7 +33,8 @@ b. Download and install virtualbox from [here](https://www.virtualbox.org/wiki/D
 For further information, please also refer to my Wiki page on setting up the [vagrant virtual machine](https://github.com/imr-framework/vs-tabletop/wiki/Virtual-Machine-with-Vagrant) 
 
 ## Step 4: Download the console fork from the [workshop branch](https://github.com/sairamgeethanath/console/tree/workshop_2025)
-In particular, we will be using the Installation folder in subsequent steps
+In particular, we will be using the Installation folder in subsequent steps.
+Make sure it is the workshop_2025 branch, else we will not be able to run some aspects of the workshop code.
 
 ## Step 5: Install the VM  - abridged from the mri4all console page [here](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment)
 a. Create folder for MRI4ALL VM, e.g. C:\mri4all
