@@ -41,7 +41,7 @@ a. Create folder for MRI4ALL VM, e.g. C:\mri4all
 
 b. From the downloaded code from Step 4, copy the Installation folder to C:\mri4all (Note:: Make sure that the browser does not add any extension to the file "Vagrantfile")
 
-c. Open a command shell and go to the folder (e.g., cd C:\mri4all)
+c. Open a command shell and go to the folder (e.g., cd C:\mri4all\Installation)
 
 d. Create the virtual machine by calling “vagrant up”. This process will take several minutes (~ 5 minutes). You will see the output from the installation process in the command shell. When done, you will see "Installation complete.".
 
