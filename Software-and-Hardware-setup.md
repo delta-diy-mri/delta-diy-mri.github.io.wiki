@@ -68,6 +68,27 @@ d. Now, click on “Connect to Host” again and select mri4all from the list. D
 You should also see the code for the gradients, passive shimming, and Pypulseq loaded and ready to go!
 For full details, please visit the mri4all console Wiki [here](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment)
 
+## Step 7: Starting MRI4ALL applications
+
+To start and test the MRI4ALL services, open a terminal in VS Code. Activate the Python virtual environment with the following command:
+```
+source /opt/mri4all/env/bin/activate
+```
+Now you can start any of the Python programs in the folder /opt/mri4all/console (e.g., "python run_acq.py" for the acquisition service). Running the UI services requires the graphical frontend (X11). To start and open the X11 UI, go to the VirtualBox VM window that appeared when you started the VM. It should show a text based login screen. Login with the username "vagrant" (password "vagrant"). On the command shell type:
+```
+startx
+```
+This should now start the XFCE window manager. Open a terminal shell ("Terminal Emulator" in the top-left menu), activate the Python virtual environment, and start the UI service with:
+```
+source /opt/mri4all/env/bin/activate
+cd /opt/mri4all/console
+python run_ui.py
+```
+Forms for the UI (.ui files) can be created/modified with the "Qt Creator" which provides a graphical form editor. Qt Creator can be started with:
+```
+qtcreator
+```
+
 ## Set up of Redpitaya as a spectrometer
 Please check out my Wiki page on the mri4all console repo on this [topic](https://github.com/mri4all/console/wiki/Setting-up-the-Red-Pitaya-board)
 
