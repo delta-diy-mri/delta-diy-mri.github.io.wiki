@@ -6,19 +6,19 @@ https://drive.google.com/drive/my-drive
 ## List of hardware tools, vendor and price
 yoke and pole piece Steel fabrication:    xometry   $2,750.34
 
-elctric winch 
+elctric winch Amazon
 
 wood :  home depot
 
-Table saw
+Table saw   home depot
 
-Nails
+Nails    Home depot
 
-Electric drill
+Electric drill   Amazon
 
-3D printer
+3D printer   Amazon
 
-PLA
+PLA   Amazon
 
 
 ## Pictures of relevant items
