@@ -28,7 +28,7 @@ For more info, visit [VS Code apps from mri4all](https://github.com/mri4all/cons
 ## Step 3: Virtual Machine using vagrant 
 a. Download and install vagrant from [here](https://developer.hashicorp.com/vagrant/install?ajs_aid=7864bc42-0569-460f-8440-cf18d3355d73&product_intent=vagrant) for your operating system.
 
-b. Download and install virtualbox from [here](https://www.virtualbox.org/wiki/Downloads) for your operating system.
+b. Download and install VirtualBox for your operating system from [here] (https://www.virtualbox.org/wiki/Downloads). Choose Basic Mode during installation. Install from the 'VirtualBox Platform Packages.' You don't need to install the 'Extension Pack.' 
 
 For further information, please also refer to my Wiki page on setting up the [vagrant virtual machine](https://github.com/imr-framework/vs-tabletop/wiki/Virtual-Machine-with-Vagrant) 
 
