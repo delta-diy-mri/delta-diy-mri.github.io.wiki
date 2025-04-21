@@ -1,4 +1,6 @@
 # Software 
+Most of these items have been reproduced from the [original mri4all console](https://github.com/mri4all/console) repository for quick reference and structured for the workshop.
+
 Contact sairam.geethanath@jhu.edu for help
 
 ## Step 1:  GitHub account 
