@@ -1,4 +1,5 @@
-# Software - Contact sairam.geethanath@jhu.edu for help
+# Software 
+Contact sairam.geethanath@jhu.edu for help
 
 ## Step 1:  GitHub account 
 If you do not have a GitHub account, please create one by visiting the [GitHub page](https://github.com/).
@@ -43,6 +44,29 @@ d. Create the virtual machine by calling “vagrant up”. This process will tak
 
 e. You can stop the virtual machine with "vagrant halt", restart it with "vagrant up", and get an SSH shell with "vagrant ssh". The VM can be deleted with "vagrant destroy".
 
+## Step 6: Running the code - reproduced from the console wiki for quick reference
+a. Open Visual Studio Code and install the following VS Code extensions (via the tool bar on the left): “Remote – SSH”, “Remote – SSH: Editing Configuration Files”, “Remote Explorer”
+
+b. Other (optional) recommended extensions: “Python”, “Pylance”, “Git Graph”, “Code Spell Checker”, "Pretty_imports", "GitHub copilot" or "Intellicode", "GitHub Actions", "Link GitHub Issues"
+
+c. When the VM is running, click on the bottom left icon in VS Code (“Open a Remote Window”) and select “Connect to Host”. Then click “Configure SSH Hosts…”. Add the following section to the configuration file (assuming the VM has been created in C:\mri4all) and save the configuration:
+```
+Host mri4all
+  HostName 127.0.0.1
+  User vagrant
+  Port 2222
+  UserKnownHostsFile /dev/null
+  StrictHostKeyChecking no
+  PasswordAuthentication no
+  IdentityFile C:/mri4all/.vagrant/machines/default/virtualbox/private_key
+  IdentitiesOnly yes
+  LogLevel FATAL  
+```
+
+d. Now, click on “Connect to Host” again and select mri4all from the list. During the first run, select “Linux” as Operating system. VS Code will now install the server application inside the VM. Afterwards, click on "Open Folder". The mri4all installation folder is at “/opt/mri4all/console”
+
+You should also see the code for the gradients, passive shimming, and Pypulseq loaded and ready to go!
+For full details, please visit the mri4all console Wiki [here](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment)
 
 ## Set up of Redpitaya as a spectrometer
 Please check out my Wiki page on the mri4all console repo on this [topic](https://github.com/mri4all/console/wiki/Setting-up-the-Red-Pitaya-board)
