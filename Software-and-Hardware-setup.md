@@ -39,7 +39,7 @@ Make sure it is the workshop_2025 branch, else we will not be able to run some a
 ## Step 5: Install the VM  - abridged from the mri4all console page [here](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment)
 a. Create folder for MRI4ALL VM, e.g. C:\mri4all
 
-b. Download the files "Vagrantfile" and "install.sh" from the MRI4ALL console repository (/console/tree/main/installation) and copy them into folder (Note:: Make sure that the browser does not add any extension to the file "Vagrantfile")
+b. From the downloaded code from Step 4, copy the Installation folder to C:\mri4all (Note:: Make sure that the browser does not add any extension to the file "Vagrantfile")
 
 c. Open a command shell and go to the folder (e.g., cd C:\mri4all)
 
