@@ -66,6 +66,6 @@ Repeat the procedure for the second vertical yoke.
  
 Insert M8 aluminum screws, and remove the wooden block.
 
-Resources:
-1) https://mriquestions.com/types-of-magnets.html
-2) https://radiopaedia.org/articles/magnets-types?lang=us
+## Resources
+1) [Types of magnets](https://mriquestions.com/types-of-magnets.html)
+2) [Types of magnets](https://radiopaedia.org/articles/magnets-types?lang=us)
