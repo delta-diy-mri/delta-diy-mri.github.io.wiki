@@ -5,3 +5,5 @@
 3. Magnets                     
 4. gradient copper plates
 5. wood
+6. PLA
+7.Litz wire
