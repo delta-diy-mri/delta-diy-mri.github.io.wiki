@@ -115,9 +115,3 @@ mri4all ALL=(root) NOPASSWD: /bin/systemctl --no-block start mri4all_recon, /bin
 
 ## Areas of potential contribution
 
-
-# Hardware - IEO
-* Opera youtube videos
-* CAD software
-* List of hardware tools, vendor and price
-* Pictures of relevant items
