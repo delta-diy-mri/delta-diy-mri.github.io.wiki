@@ -10,6 +10,7 @@ The RF is a single channel Tx/Rx  single layer solenoid, 5.4cm diameter, 9cm lon
 1. Wind the wire on the RF wire groove.
 
 2. Determine the inductance
+
    a). Measure with LCR meter
 
    b). Calculate inductance![image](https://github.com/user-attachments/assets/671ce200-d01f-4bc4-a357-cb419be60d27), where l is the length,N is the number of turns, and A is the cross-sectional area.
