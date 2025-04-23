@@ -1,7 +1,6 @@
-# Software 
 Most of these items have been reproduced from the [original mri4all console](https://github.com/mri4all/console) repository for quick reference and structured for the workshop.
 
-Contact sairam.geethanath@jhu.edu for help
+Contact sairamgeethanath@gmail.com for help or post [issues](https://github.com/delta-diy-mri/delta-diy-mri.github.io/issues) on this repository
 
 ## Step 1:  GitHub account 
 If you do not have a GitHub account, please create one by visiting the [GitHub page](https://github.com/).
