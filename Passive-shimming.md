@@ -56,4 +56,4 @@ This script automates the process of designing and optimizing passive shim trays
 
 
 Resources:
-1. https://mriquestions.com/passive-shimming.html
+1. MRI Q&A (https://mriquestions.com/passive-shimming.html)
