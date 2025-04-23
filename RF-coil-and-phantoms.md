@@ -2,7 +2,7 @@
 
 ## Design and simulation
 
-The RF is a single channel Tx/Rx  single layer solenoid, 3cm inner diameter, 3.5cm outer diameter, 7cm long, 2.5mm pitch, litzwire diameter is 1.29mm (AWG 16)
+The RF is a single channel Tx/Rx  single layer solenoid, 3cm inner diameter, 3.5cm outer diameter, 7cm long, 2.5mm pitch, litzwire diameter is 1.29mm (AWG 16), nad segmented in the middle.
 
 
 ![3cm coil](https://github.com/user-attachments/assets/e5017e05-9432-49bd-83d9-d6fe10c2e2e8)
@@ -10,15 +10,18 @@ The RF is a single channel Tx/Rx  single layer solenoid, 3cm inner diameter, 3.5
 
 
 ## Building the RF coil
-1. Wind the wire on the RF wire groove.
+1.Design the cylinder with grooves in solidworks, and 3D print.
 
-2. Determine the inductance
+2. Wind the wire on the RF wire groove.
+
+3. Determine the inductance
 
    a). Measure with LCR meter
 
    b). Calculate inductance![image](https://github.com/user-attachments/assets/671ce200-d01f-4bc4-a357-cb419be60d27), where l is the length,N is the number of turns, and A is the cross-sectional area.
 
 3. Determine the tuning and matching capacitance
+
 4. Solder the capacitors.
 
 
