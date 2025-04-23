@@ -2,7 +2,7 @@
 
 ## Design and simulation
 
-The RF is a single channel Tx/Rx  single layer solenoid, 5.4cm diameter, 9cm long, 3mm pitch, wire diameter is 1.29mm (AWG 16)
+The RF is a single channel Tx/Rx  single layer solenoid, 3cm inner diameter, 3.5cm outer diameter, 7cm long, 2.5mm pitch, litzwire diameter is 1.29mm (AWG 16)
 
 
 ![3cm coil](https://github.com/user-attachments/assets/e5017e05-9432-49bd-83d9-d6fe10c2e2e8)
