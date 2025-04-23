@@ -56,4 +56,4 @@ This script automates the process of designing and optimizing passive shim trays
 
 
 Resources:
-1. [About Passive Shimming] (https://mriquestions.com/passive-shimming.html)
+1. [About Passive Shimming](https://mriquestions.com/passive-shimming.html)
