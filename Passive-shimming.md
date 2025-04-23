@@ -53,3 +53,7 @@ This script performs passive magnetic shimming to improve the homogeneity of a m
 - A `.pkl` file containing the optimized shim tray for future use.
 
 This script automates the process of designing and optimizing passive shim trays for magnetic field correction. 
+
+
+Resources:
+1. https://mriquestions.com/passive-shimming.html
