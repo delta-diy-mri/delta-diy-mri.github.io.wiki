@@ -5,7 +5,7 @@
 | ---  |---    | ---   | ---     | --- |
 |  1 |Magnets | 6 | $850 | Welson's company |
 | 2 | silcon steel|1 roll| $98|ebay|
-| 3| yoke, magnet alligment cylinder,and pole piece fabrication|8| $2700|xometry|                                                     
+| 3| yoke, magnet alligment cylinder,and pole piece fabrication|8| $2750.34|xometry|                                                     
 | 4 |Gradient copper plates|6|$40|amazon|
 | 5 | Wood|---| $--|home depot|
 | 2 | electric winch|1 | $--|amazon|
