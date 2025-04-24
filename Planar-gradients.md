@@ -87,6 +87,9 @@ The CNC-fabricated gradients are inserted into the gradient holder slot that is 
 
 
 
-
-
+## Resources
+1. [Gradient coils](https://mriquestions.com/gradient-coils.html)
+2. [Gradient (Z-direction)](https://mriquestions.com/how-do-z-gradients-work.html)
+3. [Gradient (XY-direction)](https://mriquestions.com/x--and-y--gradients.html)
+4. [Gradients-Different Topics](https://mriquestions.com/gradients.html)
 
