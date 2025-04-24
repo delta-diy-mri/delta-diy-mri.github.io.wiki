@@ -12,6 +12,4 @@
 | 7 | nails|--| $--|home depot|
 | 8 | litz wire|1 roll| $--|amazon|
 | 9 | 3d printer|1 | $--|--|
-
-
-8. PLA   Amazon
+| 2 | PLA|--| $--|amazon|
