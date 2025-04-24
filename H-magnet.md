@@ -68,4 +68,4 @@ Insert M8 aluminum screws, and remove the wooden block.
 
 ## Resources
 1) [Types of magnets](https://mriquestions.com/types-of-magnets.html)
-2) [Types of magnets](https://radiopaedia.org/articles/magnets-types?lang=us)
+2) [Types of magnets- Permanent, resistive, conductive](https://radiopaedia.org/articles/magnets-types?lang=us)
