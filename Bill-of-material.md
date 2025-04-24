@@ -8,19 +8,10 @@
 | 3| yoke, magnet alligment cylinder,and pole piece fabrication|8| $2750.34|xometry|                                                     
 | 4 |Gradient copper plates|6|$40|amazon|
 | 5 | Wood|---| $--|home depot|
-| 2 | electric winch|1 | $--|amazon|
-| 2 | nails|--| $--|home depot|
-| 2 | litz wire|1 roll| $--|amazon|
+| 6 | electric winch|1 | $--|amazon|
+| 7 | nails|--| $--|home depot|
+| 8 | litz wire|1 roll| $--|amazon|
+| 9 | 3d printer|1 | $--|--|
 
-
-1. yoke and pole piece Steel fabrication:    xometry   $2,750.34
-
-2. elctric winch Amazon
-
-
-5. Nails    Home depot
-
-
-7. 3D printer   Amazon
 
 8. PLA   Amazon
