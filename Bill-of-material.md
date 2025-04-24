@@ -1,4 +1,4 @@
-# Subsystem wise component and price data 
+# component and price data (H magnet) 
 
 
 | Item # |Component   | Quantity  | Price    | Vendor |
