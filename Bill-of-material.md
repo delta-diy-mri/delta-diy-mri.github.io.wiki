@@ -7,9 +7,7 @@
 | 2 | silcon steel|1 roll| $98|ebay|
 | 3| yoke, magnet alligment cylinder,and pole piece fabrication|8| $2700|xometry|                                                     
 | 4 |Gradient copper plates|6|$40|amazon|
-2. AISI 1018 STEEL fabrication                               9980      Xometry  
-             
-4. gradient copper plates
+| 5 | Wood|---| $--|home depot|
 5. wood
 6. PLA
 7. Litz wire
