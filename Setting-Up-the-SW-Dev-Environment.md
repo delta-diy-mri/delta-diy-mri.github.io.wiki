@@ -63,6 +63,7 @@ Host mri4all
 ```
 
 d. Now, click on “Connect to Host” again and select mri4all from the list. During the first run, select “Linux” as Operating system. VS Code will now install the server application inside the VM. Afterwards, click on "Open Folder". The mri4all installation folder is at “/opt/mri4all/console”
+e. Once connected, if you get a prompt to Install Python extensions from VS, please accept.
 
 You should also see the code for the gradients, passive shimming, and Pypulseq loaded and ready to go!
 For full details, please visit the mri4all console Wiki [here](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment)
