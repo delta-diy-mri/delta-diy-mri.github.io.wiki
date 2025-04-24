@@ -57,4 +57,4 @@ This script automates the process of designing and optimizing passive shim trays
 
 ## Resources
 1. [About Passive Shimming](https://mriquestions.com/passive-shimming.html)
-2. Dorri, B., M. E. Vermilyea, and W. E. Toffolo. "Passive shimming of MR magnets: algorithm, hardware, and results." IEEE transactions on applied superconductivity 3, no. 1 (1993): 254-257.[Article](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=233719)
+2. Dorri, B., M. E. Vermilyea, and W. E. Toffolo. "Passive shimming of MR magnets: algorithm, hardware, and results." IEEE transactions on applied superconductivity 3, no. 1 (1993): 254-257. [Article](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=233719)
