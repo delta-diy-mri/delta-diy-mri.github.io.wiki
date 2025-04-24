@@ -57,7 +57,7 @@ Host mri4all
   UserKnownHostsFile /dev/null
   StrictHostKeyChecking no
   PasswordAuthentication no
-  IdentityFile C:/mri4all/Installation/.vagrant/machines/default/virtualbox/private_key
+  IdentityFile C:/mri4all/installation/.vagrant/machines/default/virtualbox/private_key
   IdentitiesOnly yes
   LogLevel FATAL  
 ```
