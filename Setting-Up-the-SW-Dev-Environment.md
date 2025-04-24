@@ -90,6 +90,13 @@ qtcreator
 
 ## Set up of Redpitaya as a spectrometer
 Please check out my Wiki page on the mri4all console repo on this [topic](https://github.com/mri4all/console/wiki/Setting-up-the-Red-Pitaya-board)
+## Some common tips to run Python code
+1. Activate the virtual environment using the commands
+```
+source <path_to_env>/bin/activate
+python <path_to_source_code_file_to_run>
+```
+
 
 ## Some troubleshooting tips:
 1. If the Redpitaya does not connect to the computer on a Ubuntu system, please change the IPv4 settings to "Share with other computers" as in the screenshot below
