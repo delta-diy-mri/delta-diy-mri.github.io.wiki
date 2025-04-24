@@ -7,6 +7,10 @@ The RF is a single channel Tx/Rx  single layer solenoid, 3cm inner diameter, 3.5
 
 ![3cm coil](https://github.com/user-attachments/assets/e5017e05-9432-49bd-83d9-d6fe10c2e2e8)
 
+![3cm rf coil](https://github.com/user-attachments/assets/8c6b8004-0be7-4e82-8f99-770b06991a9e)
+
+
+
 
 
 ## Building the RF coil
