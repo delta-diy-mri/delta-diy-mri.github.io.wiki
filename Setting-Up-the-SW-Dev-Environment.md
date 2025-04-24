@@ -32,17 +32,17 @@ b. Download and install VirtualBox for your operating system from [here] (https:
 For further information, please also refer to my Wiki page on setting up the [vagrant virtual machine](https://github.com/imr-framework/vs-tabletop/wiki/Virtual-Machine-with-Vagrant) 
 
 ## Step 4: Download the console fork from the [workshop branch](https://github.com/sairamgeethanath/console/tree/workshop_2025)
-In particular, we will be using the Installation folder in subsequent steps.
+In particular, we will be using the installation folder in subsequent steps.
 Make sure it is the workshop_2025 branch, else we will not be able to run some aspects of the workshop code.
 
 ## Step 5: Install the VM  - abridged from the mri4all console page [here](https://github.com/mri4all/console/wiki/Setting-Up-the-Dev-Environment)
 a. Create folder for MRI4ALL VM, e.g. C:\mri4all
 
-b. From the downloaded code from Step 4, copy the Installation folder to C:\mri4all (Note:: Make sure that the browser does not add any extension to the file "Vagrantfile")
+b. From the downloaded code from Step 4, copy the installation folder to C:\mri4all (Note: Make sure that the browser does not add any extension to the file "Vagrantfile")
 
-c. Open a command shell (either by pressing the windows key + r, and then typing 'cmd' in the box or clicking the Windows sign and then searching for 'command prompt') and go to the folder (e.g., cd C:\mri4all\Installation)
+c. Open a command shell (either by pressing the windows key + r, and then typing 'cmd' in the box or clicking the Windows sign and then searching for 'command prompt') and go to the folder (e.g., cd C:\mri4all\installation)
 
-d. Create the virtual machine by typing ```vagrant up```. This process will take several minutes (~ 5 minutes). You will see the output from the installation process in the command shell. When done, you will see "Installation complete." Please do not click on any VM VirtualBox windows during the installation.
+d. Create the virtual machine by typing ```vagrant up```. This process will take several minutes (~ 5 minutes). You will see the output from the installation process in the command shell. When done, you will see "installation complete." Please do not click on any VM VirtualBox windows during the installation.
 
 e. You can stop the virtual machine with "vagrant halt", restart it with "vagrant up", and get an SSH shell with "vagrant ssh". The VM can be deleted with "vagrant destroy".
 
