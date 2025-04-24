@@ -9,7 +9,7 @@
 | 4 |Gradient copper plates|6|$40|amazon|
 | 5 | Wood|---| $--|home depot|
 | 2 | electric winch|1 | $--|amazon|
-| 2 | silcon steel|1 roll| $98|ebay|
+| 2 | nails|--| $--|home depot|
 | 2 | silcon steel|1 roll| $98|ebay|
 7. Litz wire
 
