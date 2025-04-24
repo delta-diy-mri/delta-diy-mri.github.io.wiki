@@ -10,9 +10,17 @@ This Wiki will help you understand the structure of the workshop and the materia
 | 3.  | Playing RF Spin Echo, 1D Spin Echo, 2D Spin Echo | System characterization, debugging and simple phantoms |
 
 
-|Session/Time| Magnet | RF | Gradient/Shims | Data acq. and reconstruction |
-| ---  |  ---    | ---    |   ---    | ---   |
-| Session 1. 9:00 - 10:30 AM |  Introduction || 
+
+<table>
+  <tr>
+    <td>One</td>
+    <td>Two</td>
+  </tr>
+  <tr>
+    <td colspan="2">Three</td>
+  </tr>
+</table>
+
 
 
 
