@@ -4,6 +4,7 @@
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 |  1 |Magnets | 6 | $850 | Welson's company |
+| 2 | 
 
                                                        QNT   PRICE     Vendor
 1. Mu-metal (high Permeability, low conductivity)       2     80       eBay     Link
