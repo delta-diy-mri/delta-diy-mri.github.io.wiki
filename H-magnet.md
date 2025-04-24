@@ -67,5 +67,6 @@ Repeat the procedure for the second vertical yoke.
 Insert M8 aluminum screws, and remove the wooden block.
 
 ## Resources
-1) [Types of magnets](https://mriquestions.com/types-of-magnets.html)
-2) [Types of magnets- Permanent, resistive, conductive](https://radiopaedia.org/articles/magnets-types?lang=us)
+1) [MR Scanner designs- closed bore, open bore, dipolar electromagnet, Hallbach configuration](https://mriquestions.com/types-of-magnets.html)
+2) [Types of magnets- permanent, resistive, conductive](https://radiopaedia.org/articles/magnets-types?lang=us)
+3) Cheng, Y.C., Brown, R.W., Thompson, M.R., Eagan, T.P. and Shvartsman, S.M., 2004. A comparison of two design methods for MRI magnets. IEEE transactions on applied superconductivity, 14(3), pp.2008-2014. [Article](https://ieeexplore.ieee.org/abstract/document/1331465)
