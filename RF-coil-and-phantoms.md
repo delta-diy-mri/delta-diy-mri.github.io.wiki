@@ -39,7 +39,7 @@ The RF is a single channel Tx/Rx  single layer solenoid, 3cm inner diameter, 3.5
 * Concepts - SG
 * Design and build - ZM
 
-Resources:
+## Resources
 
 1) [Radiofrequency Coils](https://mriquestions.com/rf-coil-functions.html)
 2) [RF coils-Different topics](https://mriquestions.com/rf--coils.html)
