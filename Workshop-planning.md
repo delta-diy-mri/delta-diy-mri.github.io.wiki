@@ -15,6 +15,7 @@
 * Scanner software - Pulse sequences for this workshop - SG (Mon)
 * Dev. env - feedback from AS, ZM and SG to update
 6. IEO/ZM - T-shirts 😺 
+7. AS - Social media aspects of the workshop - X, LinkedIn, Update GitHub webpage with images and the like. ZB should announce guidelines.
 
 
 # Meeting 11 - 04/18/2025
