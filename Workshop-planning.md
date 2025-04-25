@@ -1,7 +1,27 @@
+# Meeting 12 - 04/25/2025
+1. SG - ZM laptop, screenshots - add, G-code, May 2nd - Silicon Steel, Food - Monday 
+2. ZM - All Wiki pages updated with MRI QA 👍, steps 6/7, Outline/structure of the poster - across 4 teams, Sharing this poster with the relevant participants ahead of time, evolution in some sense (digital posters)
+3. IEO - C/H magnet materials done, Wiki 
+4. AS - 
+5. Wiki pages:
+* Home - SG
+* Bill of Material - Prices/IEO
+* Field Mapping Robot - Script names/IEO
+* Hardware educational resources - Formatting/IEO
+* Passive shimming - outputs from slides IEO poster/SG
+* Planar gradients - update design - SG/ update integration - IEO; test design now; updated design by 2 PM; evening trial etch, Saturday night or Sunday evening - etch other plates --> 6 plates in all
+* RF coils and phantoms - Updates required IEO/ZM (Mon/Tue)
+* Scanner packaging - AS - 1 hour's job
+* Scanner software - Pulse sequences for this workshop - SG (Mon)
+* Dev. env - feedback from AS, ZM and SG to update
+6. IEO/ZM - T-shirts 😺 
+
+
 # Meeting 11 - 04/18/2025
 1. Work so far
 * SG - Env set, needs to be tested on AS/ZM laptops, screenshots; * Wiki - software sequence examples - Monday screenshots *; G-code given; Food - Go but needs to be ordered Monday, T-shirts - Ivan to follow up with Jordan about the cart - informed earlier; 
-* ZM — Some Wiki pages are pending, and more resources will be added. On Monday, test out the Pypulseq PowerPoint. Review the A3 posters—AS will participate; SG will remind. 
+* ZM — Some Wiki pages are pending, and more resources will be added. On Monday, test out the Pypulseq PowerPoint. 
+* Review the A3 posters—AS will participate; SG will remind. 
 * IEO - Did not attend - exams/daughter sick
 
 
