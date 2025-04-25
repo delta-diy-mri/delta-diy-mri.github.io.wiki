@@ -42,7 +42,7 @@ The RF is a single channel Tx/Rx  single layer solenoid, 3cm inner diameter, 3.5
 
 ## Relaxometry phantoms
 * Concepts - SG
-* Phantom Design
+* Phantom Design - 
 The phantom set consisted of one tube filled with ultrapure water and four tubes containing CuSO₄ solutions at concentrations of 6, 20, 40, and 60 mM in ultrapure water. All tubes were filled to the brim to minimize the presence of air and subsequently degassed by sonicating for 10 minutes in a water bath sonicator. Falcon 50 mL conical centrifuge tubes (1.2-inch diameter) were used for all samples.
 
 ## Resources
