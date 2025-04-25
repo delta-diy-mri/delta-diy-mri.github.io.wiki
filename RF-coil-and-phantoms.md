@@ -24,6 +24,8 @@ The RF is a single channel Tx/Rx  single layer solenoid, 3cm inner diameter, 3.5
 
 
 3. Determine the tuning and matching capacitance
+   
+   https://onlinelibrary.wiley.com/doi/epdf/10.1002/cmr.b.20029
 
 4. Solder the capacitors.
 
@@ -46,3 +48,4 @@ The RF is a single channel Tx/Rx  single layer solenoid, 3cm inner diameter, 3.5
 
 1) [Radiofrequency Coils](https://mriquestions.com/rf-coil-functions.html)
 2) [RF coils-Different topics](https://mriquestions.com/rf--coils.html)
+3) https://onlinelibrary.wiley.com/doi/epdf/10.1002/cmr.b.20029
