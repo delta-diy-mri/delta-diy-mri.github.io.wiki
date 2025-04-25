@@ -20,11 +20,8 @@ This is a 3 cm. coil
 
 2. Wind the wire on the RF wire groove.
 
-3. Determine the inductance
+3. Measure inductance with LCR meter
 
-   a). Measure with LCR meter
-
-   b). Calculate inductance![image](https://github.com/user-attachments/assets/671ce200-d01f-4bc4-a357-cb419be60d27), where l is the length,N is the number of turns, and A is the cross-sectional area.
 
 3. Determine the tuning and matching capacitance
 
