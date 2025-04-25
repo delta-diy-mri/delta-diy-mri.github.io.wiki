@@ -49,4 +49,4 @@ The phantom set consisted of one tube filled with ultrapure water and four tubes
 
 1) [Radiofrequency Coils](https://mriquestions.com/rf-coil-functions.html)
 2) [RF coils-Different topics](https://mriquestions.com/rf--coils.html)
-3) https://onlinelibrary.wiley.com/doi/epdf/10.1002/cmr.b.20029
+3) [Tuning and MatchingRequirements of RF Coils](https://onlinelibrary.wiley.com/doi/epdf/10.1002/cmr.b.20029)
