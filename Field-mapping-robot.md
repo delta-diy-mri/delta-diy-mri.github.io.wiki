@@ -12,6 +12,8 @@ The field mapping robot is designed to deliver a sturdy three-axis linear stage 
 3. Set the dimensions (X, Y, Z) and the resolution of the desired volume to be measured.
 
 4. Start the measurements.  
+   
+  
 
 ## Resources
 1. Check out the presentation on building the robot step-by-step in this [Building Guide](https://github.com/imr-framework/mapping_robot/blob/main/robot%20build.pptx)
