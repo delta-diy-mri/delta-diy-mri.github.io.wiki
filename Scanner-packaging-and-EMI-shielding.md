@@ -1,3 +1,3 @@
-# Mechanical housing
+## Mechanical housing
 
-# EMI shielding
+## EMI shielding
