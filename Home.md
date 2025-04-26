@@ -1,3 +1,6 @@
+## Please find the schedule below
+
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -11,7 +14,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:////Users/sairamgeethanath/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip.htm">
 <link rel=File-List
 href="file:////Users/sairamgeethanath/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -247,7 +250,7 @@ td
 	mso-font-charset:0;
 	text-align:center;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
