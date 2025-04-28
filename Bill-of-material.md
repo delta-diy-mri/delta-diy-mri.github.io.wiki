@@ -11,5 +11,4 @@
 | 6 | electric winch|1 | $80|amazon|
 | 7 | nails|2 boxes| $7.3|home depot|
 | 8 | litz wire|1 roll| $23|amazon|
-| 9 | 3d printer|1 | $--|--|
 | 2 | PLA|4| $20|amazon|
