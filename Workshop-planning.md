@@ -3,6 +3,9 @@
 2. ZM - All Wiki pages updated with MRI QA 👍, steps 6/7, Outline/structure of the poster - across 4 teams, Sharing this poster with the relevant participants ahead of time, evolution in some sense (digital posters)
 3. IEO - C/H magnet materials done, Wiki 
 4. AS - 
+a. Feedback on the Dev. Environment - add to Wiki; 
+b. how to restart the VM; Posters with ZM; 
+c. Help with gradients 
 5. Wiki pages:
 * Home - SG
 * Bill of Material - Prices/IEO
