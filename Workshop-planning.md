@@ -6,7 +6,8 @@
 a. Feedback on the Dev. Environment - add to Wiki; 
 b. how to restart the VM; Posters with ZM; 
 c. Help with gradients 
-5. Wiki pages:
+
+5. <b> Wiki pages </b>:
 * Home - SG
 * Bill of Material - Prices/IEO
 * Field Mapping Robot - Script names/IEO
