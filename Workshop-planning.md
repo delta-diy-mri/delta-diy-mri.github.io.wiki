@@ -1,5 +1,6 @@
 Tasks
-
+1. SG- Add Aruna singh (faruna1@jhmi.edu), Gizeaddis Simegn (gsimegn1@jh.edu) to Teams
+2. Remove Aaron and Jose from the Teams.
 
 # Meeting 12 - 04/25/2025
 1. SG - ZM laptop, screenshots - add, G-code, May 2nd - Silicon Steel, Food - Monday 
