@@ -291,3 +291,13 @@ Milestone 3 | Improved   image and scanner casing | History - Prof. Barker: The 
 </body>
 
 </html>
+
+
+## Software exercises:
+1. Pypulseq - Spin Echo using Google Colab
+2. Console - 
+* Up to RedPitaya demo - play different sequences
+* Changing the default values of RF Spin Echo
+* QtCreator - button add 
+3. Passive shimming - different DSVs
+4. Gradient design - different SD of the weighting function - convergence or not 
