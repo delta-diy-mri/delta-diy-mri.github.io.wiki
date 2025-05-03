@@ -26,7 +26,7 @@ For more info, visit [VS Code apps from mri4all](https://github.com/mri4all/cons
 
 ## Step 3: Virtual Machine using vagrant 
 
-*If you are using a Macintosh with an M1 chip or later, jump to [Step 8](#step-8-macintosh-computers-m1-chipsets) 
+*If you are using a Macintosh with an M1 chip or later, jump to [Step 8](#step-8-macintosh-computers--m1-chipsets) 
 
 a. Download and install vagrant from [here](https://developer.hashicorp.com/vagrant/install?ajs_aid=7864bc42-0569-460f-8440-cf18d3355d73&product_intent=vagrant) for your operating system.
 
