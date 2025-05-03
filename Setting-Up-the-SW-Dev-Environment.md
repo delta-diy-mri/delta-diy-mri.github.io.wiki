@@ -2,6 +2,8 @@ Most of these items have been reproduced from the [original mri4all console](htt
 
 Contact sairamgeethanath@gmail.com for help or post [issues](https://github.com/delta-diy-mri/delta-diy-mri.github.io/issues) on this repository
 
+**Make sure you have a stable internet connection. If you not use your phone's hotspot!**
+
 ## Step 1:  GitHub account 
 If you do not have a GitHub account, please create one by visiting the [GitHub page](https://github.com/).
 
