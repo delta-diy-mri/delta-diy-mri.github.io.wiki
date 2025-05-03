@@ -94,6 +94,29 @@ qtcreator
 
 ## Step 8: Macintosh computers >= M1 chipsets
 
+ 📢 Bad news first! The mri4all console cannot be run without changes to path in the code. So, that requires some work after the workshop.
+The other two repositories can be installed like normal GitHub repos using the following steps. We successfully tested this on two laptops with M1/M2.
+
+a. Passive shimming: In your VSCode select a folder you would like to install the repo, open a new terminal and type
+```
+git clone --branch workshop_2025 https://github.com/imr-framework/passive_shimming.git
+```
+Then using cmd + shift + P, select Python interpreter. 
+**Please choose a Python version that is 3.10.x**
+Then accept the requirements.txt from the cloned folder when VSCode prompts to install a virtual environment 
+
+
+b.  Planar Gradient Coil Design: In your VSCode select a folder you would like to install the repo, open a new terminal and type
+```
+git clone --branch workshop_2025 https://github.com/imr-framework/planar_gradient_coil_design.git
+```
+Then, using cmd + shift + P, select Python interpreter. 
+**Please choose a Python version that is 3.10.x**
+Then accept the requirements.txt from the cloned folder when VSCode prompts to install a virtual environment 
+
+
+
+
 ## Set up of Redpitaya as a spectrometer
 Please check out my Wiki page on the mri4all console repo on this [topic](https://github.com/mri4all/console/wiki/Setting-up-the-Red-Pitaya-board)
 ## Some common tips to run Python code
