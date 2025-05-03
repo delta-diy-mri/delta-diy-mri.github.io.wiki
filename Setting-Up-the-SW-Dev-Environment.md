@@ -25,6 +25,9 @@ For more info, visit [VS Code apps from mri4all](https://github.com/mri4all/cons
 
 
 ## Step 3: Virtual Machine using vagrant 
+
+*If you are using a Macintosh with an M1 chip or later, jump to [Step 8] 
+
 a. Download and install vagrant from [here](https://developer.hashicorp.com/vagrant/install?ajs_aid=7864bc42-0569-460f-8440-cf18d3355d73&product_intent=vagrant) for your operating system.
 
 b. Download and install VirtualBox for your operating system from [here] (https://www.virtualbox.org/wiki/Downloads). Choose Basic Mode during installation. Install from the 'VirtualBox Platform Packages.' You don't need to install the 'Extension Pack.' 
@@ -88,6 +91,8 @@ Forms for the UI (.ui files) can be created/modified with the "Qt Creator" which
 ```
 qtcreator
 ```
+
+## Step 8: Macintosh computers >= M1 chipsets
 
 ## Set up of Redpitaya as a spectrometer
 Please check out my Wiki page on the mri4all console repo on this [topic](https://github.com/mri4all/console/wiki/Setting-up-the-Red-Pitaya-board)
