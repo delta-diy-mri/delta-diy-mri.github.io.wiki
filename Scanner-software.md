@@ -24,3 +24,11 @@ In this workshop, we will limit our usage to four simple sequences listed below.
 
 ### 2D Spin echo
 
+##. Exercises
+
+### 1. Pypulseq - Radio-Frequency Spin Echo
+Use the Jupyter Notebook on Google Colab [here](https://colab.research.google.com/drive/1TyanQEKbabfAy3aZh5Mw8se2SlD00wxL)
+
+### 2. Passive shimming - Change DSV
+
+### 3. Planar Gradient Design - Change DSV
