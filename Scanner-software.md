@@ -27,9 +27,9 @@ In this workshop, we will limit our usage to four simple sequences listed below.
 ## Exercises
 
 ### 1. Pypulseq - Radio-Frequency Spin Echo
-Use the Jupyter Notebook on Google Colab [here](https://colab.research.google.com/drive/1TyanQEKbabfAy3aZh5Mw8se2SlD00wxL)
-a. Convert 2D multi-slice to 1D SE
-b. Convert 1D SE to RF SE
+Use the Jupyter Notebook on Google Colab [here](https://colab.research.google.com/drive/1TyanQEKbabfAy3aZh5Mw8se2SlD00wxL) \
+a. Convert 2D multi-slice to 1D SE \
+b. Convert 1D SE to RF SE 
 
 ### 2. Passive shimming - Change DSV
 
