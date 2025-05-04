@@ -77,7 +77,12 @@ This script provides a flexible and robust framework for designing planar gradie
 
 
 ## 3D printing and integration with the scanner
-![gradient tray ](https://github.com/user-attachments/assets/f7823ab7-142e-45dd-8883-146886a964f1)
+![Picture2](https://github.com/user-attachments/assets/4e2e0fb5-d9aa-497b-9c53-58c179ad76c2)
+
+
+![grad1](https://github.com/user-attachments/assets/875a99fb-36e0-486d-8cd3-14f6583c5336)
+
+
 The CNC-fabricated gradients are inserted into the gradient holder slot that is screwed to the shim tray.
 
 
