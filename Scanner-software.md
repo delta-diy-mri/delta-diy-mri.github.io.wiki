@@ -32,9 +32,9 @@ a. Convert 2D multi-slice to 1D SE \
 b. Convert 1D SE to RF SE 
 
 ### 2. Passive shimming - Change DSV
-a. 5 cm
+a. 5 cm \
 b. 3 cm
 
 ### 3. Planar Gradient Design - Change DSV
-a. 3.1 cm
+a. 3.1 cm \
 b. 3.5 cm
