@@ -53,6 +53,12 @@ d. Create the virtual machine by typing ```vagrant up```. This process will take
 
 e. You can stop the virtual machine with "vagrant halt", restart it with "vagrant up", and get an SSH shell with "vagrant ssh". The VM can be deleted with "vagrant destroy".
 
+f. If you want to share files/folders between the VM and host machine, please include this line in the vagrantfile under the installation folder:
+``` 
+config.vm.sync.folder ".", "/opt/sync_folder", type: "rsync", rsync__exclude: ".git/"
+```
+ 
+
 ## Step 6: Running the code - reproduced from the console wiki for quick reference
 
 a. When the VM is running, click on the bottom left icon in VS Code (“Open a Remote Window”) and select “Connect to Host”. Then click “Configure SSH Hosts…”. Add the following section to the configuration file (assuming the VM has been created in C:\mri4all) and save the configuration:
