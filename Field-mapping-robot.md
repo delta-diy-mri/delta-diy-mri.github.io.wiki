@@ -7,6 +7,9 @@ The field mapping robot is designed to deliver a sturdy three-axis linear stage 
 
 1. Position the robot's hall sensor at the iso-center of the scanner
 
+     cd fmr
+python move_to_home.py x y z
+
 2. Move the probe backwards by half the length of the x-axis of the target volume to be measured and set it as the home position.
 
 3. Set the dimensions (X, Y, Z) and the resolution of the desired volume to be measured.
