@@ -57,7 +57,13 @@ f. If you want to share files/folders between the VM and host machine, please in
 ``` 
 config.vm.sync.folder ".", "/opt/sync_folder", type: "rsync", rsync__exclude: ".git/"
 ```
- 
+ A sample code snippet is provided below for reference
+```
+Vagrant.configure(2) do |config|
+  config.vm.box = "bento/ubuntu-22.04" # 22.04 LTS
+  config.vm.provision "shell", inline: $script
+  config.vm.sync.folder ".", "/opt/sync_folder", type: "rsync", rsync__exclude: ".git/"
+```
 
 ## Step 6: Running the code - reproduced from the console wiki for quick reference
 
