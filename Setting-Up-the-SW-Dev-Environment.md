@@ -162,6 +162,10 @@ mri4all ALL=(root) NOPASSWD: /bin/systemctl --no-block start mri4all_recon, /bin
      c. To edit the sudoers file you need to have superuser previleges, and then you can use the command: \
 ` sudo visudo`
 
+4. If you are using the Next Unit of Computing device for the host Linux system, then:
+a. the bootscreen password is ```mri4all``` \
+b. Given that the internet is shared, Ubuntu might not connect to internet on reboot. In these cases, please go to the network's settings - > IPv4 and uncheck ``` share with other computers``` to connect to internet. Once connected to internet, check the ```share with other computers ``` again to connect to the RedPitaya board.
+
 ## Contribution guidelines
 
 ## Areas of potential contribution
