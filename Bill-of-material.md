@@ -7,7 +7,7 @@
 | 2 | Silcon steel|1 roll| $98|ebay|
 | 3| Yoke, magnet alligment cylinder,and pole piece fabrication|8| $2750.34|xometry|                                                     
 | 4 |Gradient copper plates|6|$40|amazon|
-| 5 | Wood|---| $199|home depot|
+| 5 | Wood(2in*10*14ft)|4| $199|home depot|
 | 6 | Electric winch|1 | $80|amazon|
 | 7 | Nails|2 boxes| $7.3|home depot|
 | 8 | Litz wire|1 roll| $23|amazon|
