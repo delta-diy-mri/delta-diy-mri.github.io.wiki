@@ -26,9 +26,8 @@ RF shield was made from a thin layer of solid copper tape, designed to mitigate 
 3. Measure inductance with LCR meter
 
 
-3. Determine the tuning and matching capacitance
+3. Determine the tuning and matching capacitance. [Article](https://onlinelibrary.wiley.com/doi/epdf/10.1002/cmr.b.20029)
    
-   https://onlinelibrary.wiley.com/doi/epdf/10.1002/cmr.b.20029
 
 4. Solder the capacitors.
 
