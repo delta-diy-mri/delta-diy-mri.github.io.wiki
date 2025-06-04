@@ -1,3 +1,22 @@
+#manuscript Meeting 1 - 06/2/2025
+
+Progress
+Tasks
+zinia: workshop structure
+ivan : spectrometor
+SG: Data acquisition
+ajay: education outcomes and feedback
+Joe O'Reilly 
+
+goals
+image quality
+llm acknowledgement
+structure of subsystem
+
+
+
+
+
 Tasks
 1. SG- Add Aruna singh (faruna1@jhmi.edu), Gizeaddis Simegn (gsimegn1@jh.edu) to Teams
 - Remove Aaron and Jose from the Teams.
