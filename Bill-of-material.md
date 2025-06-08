@@ -3,12 +3,12 @@
 
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
-|  1 |Magnets | 6 | $850 | ANHUI DENGKE MAGNET CO.LTD |
-| 2 | Silcon steel|1 roll| $98|ebay|
-| 3| Yoke, magnet alligment cylinder,and pole piece fabrication|8| $2750.34|xometry|                                                     
-| 4 |Gradient copper plates|6|$40|amazon|
-| 5 | Wood(2in,10in,14ft)|4| $199|home depot|
-| 6 | Electric winch|1 | $80|amazon|
-| 7 | Nails|2 boxes| $7.3|home depot|
-| 8 | Litz wire|1 roll| $23|amazon|
-| 2 | PLA|4| $20|amazon|
+|  1 |Magnets | 6 | $850 | [ANHUI DENGKE MAGNET CO.LTD](https://www.made-in-china.com/showroom/welson189/) |
+| 2 | Silcon steel|1 roll| $98|[ebay](https://www.ebay.com/itm/387518934461?_skw=silicon+steel&itmmeta=01JSF98QDM4249BZWH9199SBNH&hash=item5a39edadbd:g:E~sAAOSw7N9nFqO6&itmprp=enc%3AAQAKAAAA0FkggFvd1GGDu0w3yXCmi1cLcfZcQ4D9bh7xLCLkxv5KFH84R2oNNWvKGayzYaIW8Qf5v8CMKNTB%2Bzh3NWQXHIPWUzmf08JeTRYkEbr%2FtDN6VhrxMjaNejTI5FzxdFw5Cj%2FLig2kGUeFOW2CiTotXKQfsDn8Ns81MOpV0a3B%2FGY4KzaCRZGc8EWnJ5gq7jdMbrAqA7q8cWgI5DHysH01CHiVB9QUM0TH1b8rgvSUb9pvucYdSj75YWMif5MOd4u6BsfBk9keK0P09bHt1FISylU%3D%7Ctkp%3ABk9SR7D3ounLZQ)|
+| 3| Yoke, magnet alligment cylinder,and pole piece fabrication|8| $2750.34|[xometry](https://www.xometry.com/)|                                                     
+| 4 |Gradient copper plates|6|$40|[amazon](https://www.amazon.com/dp/B09B1PTL8L?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1)|
+| 5 | Wood(2in,10in,14ft)|4| $22|[home depot](https://www.homedepot.com/p/2-in-x-12-in-x-8-ft-2-Premium-Grade-Fir-Dimensional-Lumber-707195/202094201)|
+| 6 | Electric winch|1 | $380|[amazon](https://www.amazon.com/OPENROAD-13500-Synthetic-Wireless-Remotes/dp/B0CJV9CV1L/ref=sr_1_4?crid=3C1SN022MEH46&dib=eyJ2IjoiMSJ9.oMNdN5OwKLqhDrRy1Hc6CO4TH10GW_GOrtEVSI2h-XUdEYcxqCnHzCGOxTi7cTr0r6S9PIfXgcnCprCO_qdA7Kn29hLNlNlhYg9E-Pm_QbR0T4dw6TTOmybV7uTwBUWsGCepBevYUgkUV4JkDsikmXLCzy-tplW5uIJDS8cOhUnD3vmWCEzawvpboXgb3mbNeOhupKw1ILttNdSQv0AJ7Sb47wF20Hj_5BFTQC4dkew.GlLBhGq3GYxFitT7GJUKIqdYn2hqleB7YTMtePKVUPA&dib_tag=se&keywords=electric%2Bwinch&qid=1749391562&sprefix=electric%2Bwinch%2Caps%2C167&sr=8-4&th=1)|
+| 7 | Nails|2 boxes| $11|[home depot](https://www.homedepot.com/p/Grip-Rite-9-x-3-in-Star-Drive-Dual-Flat-Head-Coarse-Thread-Construction-Screws-1-lb-Box-3GCS1/204959258)|
+| 8 | Litz wire|1 roll| $23|[amazon](https://www.amazon.com/GatherTOOL-Strands-Multi-Strand-Polyester-Envelope/dp/B0C6FLV8KD/ref=sr_1_8?crid=2WKBQ3ON8MPFZ&dib=eyJ2IjoiMSJ9.tSJ1v6AMoXHFFDRTm_KD5JweQ9JgZD9dkOl6L6GRMwA-bLKMXMuuKOz2j7ZkC2S2FiSslzRrgysbb5ys28B9Ju59XBekipqMkZUi1oXbjNebrJlPqOUOM2aOSZAfnDdrRx6dJPfuSihUB-eaNftyRexXd0Pbo8xZJOBonHDVvVqnFqoV5opNPEPk-kJlMBaC-eoWWCf7koVGvJbbrrY3WV7HkluhpJ31sgCBq_fYYEFR2McwaSZNjne6Kazj5biJLL-o2-Z1a8gIWM57tF3Nw3fpAKyqWYAFITNbAQkXu6o.Q9fEggvfPltEar7xvbZQ7zk90r3qNVQVtWa89EGYYBI&dib_tag=se&keywords=litz%2Bwire&qid=1748357423&sprefix=litz%2Caps%2C99&sr=8-8&th=1)|
+| 2 | PLA|4| $20|[amazon](https://www.amazon.com/Creality-PLA-Filament-Hyper-Dimensional/dp/B0BY1ZMCW8/ref=sr_1_1_sspa?crid=3VD74R7TJOIRQ&dib=eyJ2IjoiMSJ9.Pp4hH7mL4LJ5E46KHe_P_Nudtw-VSaTSfPB_PUjfXGXvxm_3G4oTV7E5rnJ5qV9EpmHM6OmiyXwKoRwX40BCGIUxXSouMdre_50RTsdcXujOedUwRHOAoeyYsCmhMV2WcitL0ejtCigrNnvovZnSX93uYSWkeWvYB2IUVuAw2ddig_xGTXndaHcIT-Yc94LEWvsQFgBmhpGAvpa_Pj5j5RuVOIX6gFc1FSdvgcbAW0k.-J9o-57rXBSH4Z_OaWkww6NAkZdoEt8svNVNFtBeqQM&dib_tag=se&keywords=pla&qid=1749391498&sprefix=pla%2Caps%2C181&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)|
