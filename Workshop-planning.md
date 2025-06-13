@@ -22,6 +22,7 @@ change of title: Building a Low-Field MRI System in Three Days:  Hands-On Approa
 1. Coil calibrattion
 2. phnatom scans
 3. conclusion
+4. screenshot of x and y gradient design and simulation
 
 **Ajay**
 
