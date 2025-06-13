@@ -1,3 +1,36 @@
+#manuscript Meeting 2 - 06/13/2025
+
+Progress
+Tasks
+
+change of title: Building a Low-Field MRI System in Three Days:  Hands-On Approach 
+
+**Ivan**: 
+1. Introduction
+2. magnet construction(results)
+3. Discussion
+4. figures
+5. Supplementary material.
+
+**ZM**
+
+1. summarise the preparation and planning
+2. feedback
+
+**SG**
+ 
+1. Coil calibrattion
+2. phnatom scans
+3. conclusion
+
+**Ajay**
+
+Acknowledgment; 6/14/2025
+
+
+
+
+
 #manuscript Meeting 1 - 06/2/2025
 
 Progress
