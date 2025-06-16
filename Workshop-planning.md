@@ -3,7 +3,7 @@
 Progress
 Tasks
 
-change of title: Building a Low-Field MRI System in Three Days:  Hands-On Approach 
+change of title: Building a Low-Field MRI System in Three Days:  Hands-On Approach  # 6/14/2025
 
 **Ivan**: 
 1. Introduction
