@@ -65,6 +65,10 @@ Repeat the procedure for the second vertical yoke.
 ![WhatsApp Image 2025-04-10 at 11 48 47_af93d215](https://github.com/user-attachments/assets/45816d51-97a0-47a6-970f-8b815f38683f)
  
 Insert M8 aluminum screws, and remove the wooden block.
+    
+##    Housing
+
+![tenacity scanner](https://github.com/user-attachments/assets/45b3c210-ae4b-4e74-809a-f4f60b3cdafd)
 
 ## Resources
 1) [MR Scanner designs- closed bore, open bore, dipolar electromagnet, Hallbach configuration](https://mriquestions.com/types-of-magnets.html)
