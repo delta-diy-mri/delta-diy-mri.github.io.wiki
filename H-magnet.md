@@ -11,7 +11,9 @@ The design, simulation, and optimisation can also be done in Opera Simulia.
 
 ## Magnet - construction 
      Assembly 1
-![Bat assem 1](https://github.com/user-attachments/assets/35e2a711-411b-449b-af65-998f41855024)
+<img src="https://github.com/user-attachments/assets/35e2a711-411b-449b-af65-998f41855024" width="600">
+<p>
+
 
 Slide the pole to the top of the magnet using a jig. with the flat surface of the of the pole pies to the magnet surface
 
@@ -19,14 +21,18 @@ Align the edge of the magnet to the edge of the pole piece  using a mallet
 
      Assembly 2
 
-![bat assem 2](https://github.com/user-attachments/assets/73eb9c6e-f128-4714-878e-4eeb619a4ec4)
+<img src="https://github.com/user-attachments/assets/73eb9c6e-f128-4714-878e-4eeb619a4ec4" width="200">
+<p>
+
 
 Slide the second magnet to the lower surface of the horizontal yoke using the jig.
 
 align the magnet to the circular extrusion of the yoke.
 
     Assembly 3
-![bat assem 3](https://github.com/user-attachments/assets/93e6b89b-a119-4789-ab54-e17da12c9aff)
+<img src="https://github.com/user-attachments/assets/93e6b89b-a119-4789-ab54-e17da12c9aff" width="200">
+<p>
+
 
 Slide the third magnet onto the magnet surface in assembly 2
 
@@ -34,7 +40,8 @@ Align the edges of the magnets
 
     Assembly 4
 
-![bat assem 4](https://github.com/user-attachments/assets/ed4870e3-6b06-4d23-95c1-451c51ebc16f)
+<img src="https://github.com/user-attachments/assets/ed4870e3-6b06-4d23-95c1-451c51ebc16f" width="200">
+<p>
 
 Slide assembly 1 to assembly 3, with the pole piece on top
 
@@ -62,13 +69,17 @@ Repeat the procedure for the second vertical yoke.
 
     Assembly 7
 
-![WhatsApp Image 2025-04-10 at 11 48 47_af93d215](https://github.com/user-attachments/assets/45816d51-97a0-47a6-970f-8b815f38683f)
+<img src="https://github.com/user-attachments/assets/45816d51-97a0-47a6-970f-8b815f38683f" width="200">
+<p>
  
 Insert M8 aluminum screws, and remove the wooden block.
     
 ##    Housing
+The mechanical housing was constructed from wood, while the magnet compartment was shielded using a 0.005-inch-thick combination of brass and copper sheets. Four Caster Wheels (Wieyunn, China) of 5-inch diameter were integrated to enhance mobility
 
-![tenacity scanner](https://github.com/user-attachments/assets/45b3c210-ae4b-4e74-809a-f4f60b3cdafd)
+<img src="https://github.com/user-attachments/assets/45b3c210-ae4b-4e74-809a-f4f60b3cdafd" width="200">
+<p>
+
 
 ## Resources
 1) [MR Scanner designs- closed bore, open bore, dipolar electromagnet, Hallbach configuration](https://mriquestions.com/types-of-magnets.html)
