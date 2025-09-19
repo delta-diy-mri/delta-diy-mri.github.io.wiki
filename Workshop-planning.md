@@ -1,3 +1,7 @@
+# pre-meeting preparation
+1. Booking the room - big rooms in Traylor ground floor 
+
+
 #manuscript Meeting 2 - 06/13/2025
 
 Progress
