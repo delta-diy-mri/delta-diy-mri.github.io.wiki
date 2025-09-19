@@ -1,5 +1,16 @@
-### Pre-meeting preparation
-1. Booking the room - big rooms in Traylor ground floor 
+### Pre-meeting preparation - Logistical roles
+1. Booking the room - big rooms in Traylor ground floor - Ivan, Ajay and Zinia 
+2. Bill of material - Ivan
+3. Food - Zinia
+4. T-shirt design and shopping - 
+5. Social Media - Ajay Sharma and Leo 
+6. 3D printing - 
+7. Software installation - M1 - M3 chipset - 
+8. Prizes - 
+9. Time keeping - 
+10. Publishing materials - 
+11. Add one more quick start sessions - add CNC machining 
+12. 
 
 
 #manuscript Meeting 2 - 06/13/2025
