@@ -1,4 +1,4 @@
-# component and price data (C magnet) 
+# Component and price data (C magnet) 
 
 
 | Item # |Component   | Quantity  | Price    | Vendor |
