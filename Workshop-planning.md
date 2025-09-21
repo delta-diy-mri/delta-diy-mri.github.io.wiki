@@ -10,7 +10,8 @@
 9. Time keeping - 
 10. Publishing materials - 
 11. Add one more quick start sessions - add CNC machining 
-12. 
+
+
 
 
 #manuscript Meeting 2 - 06/13/2025
