@@ -3,7 +3,7 @@
 
 * Participants: 
 
-### 1. Background (5 min.)
+### 1. Introductions and background (5 min.)
 * Workshop background/structure/overview - our workshop [website](https://delta-diy-mri.github.io/)
 * Previous workshop learning 
 
