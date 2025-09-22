@@ -1,18 +1,43 @@
-### Pre-meeting preparation - Logistical roles
-1. Booking the room - big rooms in Traylor ground floor - Ivan, Ajay and Zinia 
-2. Bill of material - Ivan
-3. Food - Zinia
-4. T-shirt design and shopping - 
-5. Social Media - Ajay Sharma and Leo 
-6. 3D printing - 
-7. Software installation - M1 - M3 chipset - 
-8. Prizes - 
-9. Time keeping - 
-10. Publishing materials - 
-11. Add one more quick start sessions - add CNC machining 
+# 2026 DIY MRI workshop notes here
+
+# Meeting 1 - 09/25/2025
+
+* Participants: 
+
+## Agenda:
+### 1. Background
+* Workshop background/structure/overview - our workshop [website](https://delta-diy-mri.github.io/)
+* Previous workshop learning 
+
+
+### 2. Broad workshop goals
+* Scientific goal - Image a sheep brain (ex vivo) 
+* Technical goal - Establish and demonstrate an open-source file standard for low-field MR scanner design, fabrication, and characterization
+* Educational goal - Expand participants' access to MR tools 
+
+
+### 3. Pre-meeting preparation - Logistical roles/committees
+* R13 proposal sharing - 
+* Budgeting - 
+* Booking the room - big rooms in Traylor ground floor - Ivan, Ajay and Zinia 
+* [Bill of material](https://github.com/delta-diy-mri/delta-diy-mri.github.io/wiki/Bill-of-material-%E2%80%90-Delta-1-%E2%80%90-Sheep-brain-imaging) - Ivan
+* Food - Zinia
+* T-shirt design and shopping - 
+* Social Media - Ajay Sharma and Leo 
+* 3D printing - 
+* Software installation - M1 - M3 chipset - 
+* Prizes - 
+* Time keeping - 
+* Publishing materials - 
+* Add one more quick start sessions - add CNC machining 
+* Eventbrite signups status - 13/50
+<img width="741" height="223" alt="image" src="https://github.com/user-attachments/assets/391bccf8-4817-45d6-981f-27dcd4ad1c71" />
 
 
 
+----------------------------------------------------------------------------------
+
+# 2025 DIY MRI workshop notes end here
 
 #manuscript Meeting 2 - 06/13/2025
 
