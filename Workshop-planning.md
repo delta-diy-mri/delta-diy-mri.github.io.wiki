@@ -15,9 +15,10 @@
 * Educational goal - Expand participants' access to MR tools 
 
 
-### 3. Pre-meeting preparation - Logistical roles/committees
+### 3. Pre-meeting preparation - Logistical roles/committees/volunteering
 * R13 proposal sharing - 
 * Budgeting - 
+* Fundraising - 
 * Booking the room - big rooms in Traylor ground floor - Ivan, Ajay and Zinia 
 * [Bill of material](https://github.com/delta-diy-mri/delta-diy-mri.github.io/wiki/Bill-of-material-%E2%80%90-Delta-1-%E2%80%90-Sheep-brain-imaging) - Ivan
 * Food - Zinia
