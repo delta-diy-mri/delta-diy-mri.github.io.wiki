@@ -22,12 +22,12 @@
 * [Bill of material](https://github.com/delta-diy-mri/delta-diy-mri.github.io/wiki/Bill-of-material-%E2%80%90-Delta-1-%E2%80%90-Sheep-brain-imaging) - Ivan
 * Food - Zinia
 * T-shirt design and shopping - 
-* Social Media - Ajay Sharma and Leo 
+* Social Media comprehensive strategy (focused and scientific only) - Ajay Sharma and Leo 
 * 3D printing - 
 * Software installation - M1 - M3 chipset - 
 * Prizes - 
 * Time keeping - 
-* Publishing materials - 
+* Publishing materials including Flyer - 
 * Add one more quick start sessions - add CNC machining 
 * Eventbrite signups status - 13/50
 <img width="741" height="223" alt="image" src="https://github.com/user-attachments/assets/391bccf8-4817-45d6-981f-27dcd4ad1c71" />
