@@ -3,7 +3,6 @@
 
 * Participants: 
 
-## Agenda:
 ### 1. Background
 * Workshop background/structure/overview - our workshop [website](https://delta-diy-mri.github.io/)
 * Previous workshop learning 
