@@ -1,6 +1,5 @@
-# 2026 DIY MRI workshop notes here
+# 2026 DIY MRI workshop  - Meeting 1 - 09/25/2025
 
-# Meeting 1 - 09/25/2025
 
 * Participants: 
 
