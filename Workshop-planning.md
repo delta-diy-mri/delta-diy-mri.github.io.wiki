@@ -3,18 +3,18 @@
 
 * Participants: 
 
-### 1. Background
+### 1. Background (5 min.)
 * Workshop background/structure/overview - our workshop [website](https://delta-diy-mri.github.io/)
 * Previous workshop learning 
 
 
-### 2. Broad workshop goals
+### 2. Broad workshop goals (30 min.)
 * Scientific goal - Image a sheep brain (ex vivo) 
 * Technical goal - Establish and demonstrate an open-source file standard for low-field MR scanner design, fabrication, and characterization
 * Educational goal - Expand participants' access to MR tools 
 
 
-### 3. Pre-meeting preparation - Logistical roles/committees/volunteering
+### 3. Pre-meeting preparation - Logistical roles/committees/volunteering (25 min.)
 * R13 proposal sharing - 
 * Budgeting - 
 * Fundraising - 
