@@ -9,7 +9,7 @@
 
 
 ### 2. Broad workshop goals (30 min.)
-* Scientific goal - Image a sheep brain (ex vivo) 
+* Scientific goal - Image a sheep brain (ex vivo) - C-shape 9 cm. 
 * Technical goal - Establish and demonstrate an open-source file standard for low-field MR scanner design, fabrication, and characterization
 * Educational goal - Expand participants' access to MR tools 
 
