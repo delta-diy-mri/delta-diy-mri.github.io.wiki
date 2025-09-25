@@ -9,27 +9,32 @@
 
 
 ### 2. Broad workshop goals (30 min.)
-* Scientific goal - Image a sheep brain (ex vivo) - C-shape 9 cm. 
+* Scientific goal - Image a sheep brain (ex vivo) - C-shape 9 cm.; Brain like in vitro phantom; ex vivo samples - @Zinia; 
 * Technical goal - Establish and demonstrate an open-source file standard for low-field MR scanner design, fabrication, and characterization
-* Educational goal - Expand participants' access to MR tools 
-
+- Try Y - all; 
+* Educational goal - Expand participants' access to MR tools - 
+- KomaMRI on Julia - MR simulator - Dinil/Leo/Jon uses it 
 
 ### 3. Pre-meeting preparation - Logistical roles/committees/volunteering (25 min.)
-* R13 proposal sharing - 
-* Budgeting - 
-* Fundraising - 
-* Booking the room - big rooms in Traylor ground floor - Ivan, Ajay and Zinia 
+* R13 proposal sharing - SG 
+* Budgeting - 20K 
+* Fundraising - 8K + others; Philips; Zinia - 
+- Sebastian -> List of tools and materials; passive shims - ?
+- Charlotte -> List available 
+* Booking the room - big rooms in Traylor ground floor - Sairam; Ajay
 * [Bill of material](https://github.com/delta-diy-mri/delta-diy-mri.github.io/wiki/Bill-of-material-%E2%80%90-Delta-1-%E2%80%90-Sheep-brain-imaging) - Ivan
-* Food - Zinia
-* T-shirt design and shopping - 
-* Social Media comprehensive strategy (focused and scientific only) - Ajay Sharma and Leo 
-* 3D printing - 
-* Software installation - M1 - M3 chipset - 
+* Food - Zinia -> Chinese buffet -> Dinil; polls 
+* T-shirt design and shopping - Zinia; Dinil; Feb - March
+* Social Media comprehensive strategy (focused and scientific only) - Ajay Sharma, Leo, Sairam, Jon, Arnold Campbell - Subtle   
+* 3D printing and CNC machining - Ivan, Sebastian, Charlotte - 
+* Software installation - M1 - M3 chipset -> VM 
 * Prizes - 
 * Time keeping - 
 * Publishing materials including Flyer - 
 * Add one more quick start sessions - add CNC machining 
-* Eventbrite signups status - 13/50
+* March for 2 days - pre-workshop build; 
+* Eventbrite signups status - 13/50; 
+* 
 <img width="741" height="223" alt="image" src="https://github.com/user-attachments/assets/391bccf8-4817-45d6-981f-27dcd4ad1c71" />
 
 
