@@ -4,7 +4,7 @@
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 |  1 |Magnets | 8 | $7200 | [ANHUI DENGKE MAGNET CO.LTD](https://www.made-in-china.com/showroom/welson189/) |
-| 2| Yoke, Magnet alligment cylinder,and Pole piece fabrication|8| $11039.2|[Xometry](https://www.xometry.com/)|                                                     
+| 2| Yoke, Magnet alligment cylinder,and Pole piece fabrication|9| $11039.2|[Xometry](https://www.xometry.com/)|                                                     
 | 3|Gradient copper plates|6|$33.34|[Amazon](https://www.amazon.com/dp/B09B1PTL8L?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1)|
 | 4| Wood(2inX10inX14ft)|4| $22|[Home depot](https://www.homedepot.com/p/2-in-x-12-in-x-8-ft-2-Premium-Grade-Fir-Dimensional-Lumber-707195/202094201)|
 | 5 | Electric winch|1 | $380|[Amazon](https://www.amazon.com/OPENROAD-13500-Synthetic-Wireless-Remotes/dp/B0CJV9CV1L/ref=sr_1_4?crid=3C1SN022MEH46&dib=eyJ2IjoiMSJ9.oMNdN5OwKLqhDrRy1Hc6CO4TH10GW_GOrtEVSI2h-XUdEYcxqCnHzCGOxTi7cTr0r6S9PIfXgcnCprCO_qdA7Kn29hLNlNlhYg9E-Pm_QbR0T4dw6TTOmybV7uTwBUWsGCepBevYUgkUV4JkDsikmXLCzy-tplW5uIJDS8cOhUnD3vmWCEzawvpboXgb3mbNeOhupKw1ILttNdSQv0AJ7Sb47wF20Hj_5BFTQC4dkew.GlLBhGq3GYxFitT7GJUKIqdYn2hqleB7YTMtePKVUPA&dib_tag=se&keywords=electric%2Bwinch&qid=1749391562&sprefix=electric%2Bwinch%2Caps%2C167&sr=8-4&th=1)|
