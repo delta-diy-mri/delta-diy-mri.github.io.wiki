@@ -1,3 +1,41 @@
+# 2026 DIY MRI workshop: Meeting 2 - 01/07/2026
+
+
+* Participants: Ivan, Sebastian, Charlotte, Jon, Ajay, Dinil, Zinia and Sairam
+
+### 1. File standard updates 
+* Three components: Configurator, Simulator, Scanner 
+* First goal: Configurator - Magnet example
+* Task 1 - All participants:
+- Edit [demo file](https://github.com/imr-framework/open-mri/blob/main/src/openmrd/demo_openmri_Ctype.py) for your subsystem. Also look into [models.py](https://github.com/imr-framework/open-mri/blob/main/src/openmrd/models.py) to edit
+
+
+### 2. Subsystem-wise tasks before 01/31
+* Magnet - Ivan: To upload step files, supply sheep brain dimensions and pictures to @charlotte
+* Gradient - Sebastian: To identify library (coilgen) for biplanar gradients
+* RF - Charlotte: To explore coil options for sheep brain 
+* Console - Jon/Sairam: To explore bSSFP/DWI (SE-TSE) for potential above and beyond existing 3D TSE 
+* Spectrometer - Sairam: 122.5 will continue
+* Acquisition - Leo/Jon/Sairam: To update library to Pypulseq 1.5.1
+* Reconstruction - Dinil/Ajay: To integrate Dinil's pipeline into the yaml file also as part of Item 1
+
+### 2. Other points
+* System phantom - Charlotte and Zinia to collaborate on phantom design and use; webpage to be updated
+* 3D printing - Charlotte and Ivan can collaborate on the "Quick start" session. Charlotte has material from before that could be useful
+* Git fundamentals - Leo, Jon and Sairam can share - webpage to be updated
+
+### 3. Logistics
+* Travel and hotel - support the three mentors from out of state
+* Venue - Book MRB-G01 for July 15th: mock build, one or two days before the event - 14th September onwards
+* Food - Budgeting for 65 participants
+* Welcome packet - TBD on R13 outcome
+
+Next meeting - First week of February
+
+
+
+
+
 # 2026 DIY MRI workshop: Meeting 1 - 09/25/2025
 
 
