@@ -5,7 +5,7 @@ This is a phantom experiments documentation
 ## Phantoms present
 
 ### 1. Phantom Zero
-A CuSO₄ (copper sulfate) solution filled in a whole tube. This is a basic homogeneous phantom used for fundamental MRI testing and calibration.
+A CuSO₄ solution filled in a whole tube. This is a basic homogeneous phantom used for fundamental MRI testing and calibration.
 
 ![PhantomZero](assets/phantom_zero.png)
 
