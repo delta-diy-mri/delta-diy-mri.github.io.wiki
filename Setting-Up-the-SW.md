@@ -32,27 +32,8 @@ Press **Ctrl+Alt+T** to open a terminal, or search for Terminal in applications.
 
 ![Terminal loaded](assets/loaded_terminal.png)
 
-### 3. Start DHCP Server
-```bash
-sudo systemctl start isc-dhcp-server
-sudo systemctl status isc-dhcp-server
-```
-Verify the service is active before proceeding.
-
-### 4. Navigate to Console Directory
-```bash
-cd /opt/mri4all/console
-```
-
-### 5. Activate Virtual Environment
-```bash
-source {ENV_NAME}/bin/activate
-```
-Replace `{ENV_NAME}` with your virtual environment directory name.
-
-![Virtual environment activated](assets/ui_venv_demo.png)
-
-### 6. Setup Marcos Server (Second Terminal)
+## Marcos server setup
+### 1. Setup Marcos Server (First Terminal instance)
 In a new terminal window (without the virtual environment), execute:
 ```bash
 cd external/marcos_extras/
@@ -63,37 +44,63 @@ Verify the marcos_server process is running:
 
 ![Marcos server running](assets/marcos_server_running.png)
 
+### Debugging
+Incase the marcos server is failing to load, try checking for the DHCP server connection if it is active
+### Check state of the DHCP Server
+```bash
+sudo systemctl status isc-dhcp-server
+```
+If not active, activate it by starting the DHCP serve using the command:
+```bash
+sudo systemctl start isc-dhcp-server
+```
+
+Then repeat the process.
+
 
 ## Running the Console Software
 
-### 1. Launch UI (First Terminal)
+### 1. Navigate to Console Directory (Second terminal)
+```bash
+cd /opt/mri4all/console
+```
+
+### 2. Activate Virtual Environment
+```bash
+source {ENV_NAME}/bin/activate
+```
+Replace `{ENV_NAME}` with your virtual environment directory name.
+
+![Virtual environment activated](assets/ui_venv_demo.png)
+
+### 3. Launch UI
 From the terminal with the activated virtual environment, run:
 ```bash
 python3 run_ui.py
 ```
 **Note:** This command requires an activated virtual environment. If the prompt does not show the environment name, activate it first.
 
-### 2. Select Subject
+### 4. Select Subject
 The mri4all UI will load. Unless instructed otherwise, select **phantom** as the default test subject.
 
 ![mri4all home screen](assets/phantomConsole.png)
 
-### 3. Start Exam & Verify System Status
+### 5. Start Exam & Verify System Status
 Click **Start Exam**, then navigate to **Control** → **System Status** to verify hardware connectivity.
 
 ![System status window](assets/systemStatus.png)
 
-### 4. Run Hardware Diagnostics
+### 6. Run Hardware Diagnostics
 From **Control**, select **Test** to execute a complete hardware validation scan. Verify all components report nominal status before proceeding.
 
 ![Hardware test results](assets/testScannerHardware.png)
 
-### 5. Select Examination Type
+### 7. Select Examination Type
 Close the system status window. Choose your desired examination protocol from the available options.
 
 ![Examination selection](assets/chooseExamination.png)
 
-### 6. Configure & Execute Exam
+### 8. Configure & Execute Exam
 - Double-click the examination to open its configuration tab
 - Modify acquisition parameters as needed
 - Check the checkbox to execute the protocol
@@ -104,15 +111,15 @@ Examples for 1D-Spin-Echo:
 
 ![1D-Spin-Echo execution](assets/x.png)
 
-### 7. Repeat & Save Results
+### 9. Repeat & Save Results
 Repeat steps 5-6 for additional examinations. Save graphical results to your desired output directory.
 
-### 8. Close Examination
+### 10. Close Examination
 When complete, close the examination window.
 
 ![Close examination dialog](assets/closeExam.png)
 
-### 9. Shutdown Console Software
+### 11. Shutdown Console Software
 Navigate to **Control** → **Shutdown** to gracefully stop the console software.
 
 ![Shutdown UI](assets/shutDownUI.png)  
