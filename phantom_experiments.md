@@ -22,3 +22,17 @@ A phantom designed to image in the Y-axis direction, captured from both back and
 | Y Back | Y Front |
 |---|---|
 | ![Y Back](assets/y_back_phantom.png) | ![Y Front](assets/y_front_phantom.png) |
+
+# The Phantom Experiment. 
+These are a set of Experiments on various phantoms and coresponding sequences you can do on them.  
+
+| Sequence | Phantoms | Acquisition Parameters |
+|---|---|---|
+|RF Spin Echo | 1. DI Water | TE = 5 |
+| | | TR = 250 |
+| |2. CuSO4 - 10, 20, 40 | TE = 5 |
+| | | TR = 250 |
+|1D Spin Echo | 1. X-Gradient |
+| | 2. Z-Gradient |
+| | 3. Y-Gradient |
+|2D Spin Echo | 1. Lauterbar Phantom | 
