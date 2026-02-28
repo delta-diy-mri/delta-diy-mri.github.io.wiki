@@ -24,6 +24,11 @@
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
+# Component and price data (Phantoms) 
+| Item # |Component   | Quantity  | Price    | Vendor |
+| ---  |---    | ---   | ---     | --- |
 
-
+# Component and price data (Covers) 
+| Item # |Component   | Quantity  | Price    | Vendor |
+| ---  |---    | ---   | ---     | --- |
 
