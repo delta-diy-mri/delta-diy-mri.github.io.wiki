@@ -1,4 +1,4 @@
-# Component and price data (C magnet) 
+# C-magnet
 
 
 | Item # |Component   | Quantity  | Price    | Vendor |
@@ -12,28 +12,28 @@
 |  7 |M8 (16mm) | 1| $9 | [Amazon](https://www.amazon.com/M8-Countersunk-Socket-Furniture-20/dp/B0CKW59YS2/ref=sr_1_19?crid=IYPABCCZRM9P&dib=eyJ2IjoiMSJ9.pQOwXbzE-_KBFs0e_fTsbV2QEgsNUiGI6yow-wmvAsudG78-elpQwMG77D5ZtMR-vIFO-ndgBlxa2yNz0XYCqjTUNp0e3s9y0DhnvK5d4hxFTEX3cFcChve3pgapEeWJSRlrjTb4oD8jCBI3swc-GaJoC5dbC2cFdEM0LE3CfRldqxreasV4VXQur-zA43X381lOEDsw1l28gLrIv3e_U48jggMvZDvnHyHSQMu2DqU.4FCfThBR-OXo8vCcZlzbMpwZH-2hbZrsMRaUaXANVgQ&dib_tag=se&keywords=m8%2Bbolt%2B20mm%2Bsocket%2Bcap&qid=1755622329&sprefix=m8%2Bbolt%2B20mm%2Bsocket%2Bcap%2Caps%2C138&sr=8-19&th=1/) |
 | 8 | Countersunk Bolts (16mm)| 1 pack | $9.19 | [Amazon](https://www.amazon.com/M8-1-25-Socket-Screws-Alloy-Steel/dp/B07XBCLGYJ/ref=sxbs_pa_sp_search_thematic_btf_sspa?content-id=amzn1.sym.dc2957f5-59a0-4027-bc7c-a7d7726dcfc0%3Aamzn1.sym.dc2957f5-59a0-4027-bc7c-a7d7726dcfc0&crid=1DRCXG9WGRCI&cv_ct_cx=m8%2Bbolt%2B20mm%2Bcounter&keywords=m8%2Bbolt%2B20mm%2Bcounter&pd_rd_i=B07XBBS7ZG&pd_rd_r=887c9c3d-1b7f-49de-903e-79a02d2183a7&pd_rd_w=ovXKh&pd_rd_wg=yG3Wl&pf_rd_p=dc2957f5-59a0-4027-bc7c-a7d7726dcfc0&pf_rd_r=DGC97X2JV0KTFZZE2R75&qid=1755622495&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=m8%2Bbolt%2B20mm%2Bcounter%2Caps%2C151&sr=1-3-fb395260-7243-4e30-82ce-3176e35831b6-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm&th=1/) |
 
-# Component and price data (Gradient coils and passive shimming) 
+# Gradient coils and passive shimming 
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
-# Component and price data (RF coils) 
+# RF coils 
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
-# Component and price data (EMI shielding and coils) 
+# EMI shielding and coils 
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
-# Component and price data (Covers) 
+# Covers
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
 
-# Component and price data (Console and Electronics) 
+# Console and Electronics
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
-# Component and price data (Phantoms) 
+# Phantoms
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
