@@ -29,7 +29,6 @@
 | ---  |---    | ---   | ---     | --- |
 
 
-
 # Component and price data (Console and Electronics) 
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
