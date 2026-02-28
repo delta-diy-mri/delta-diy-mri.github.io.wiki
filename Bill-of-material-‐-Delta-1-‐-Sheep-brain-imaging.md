@@ -20,6 +20,16 @@
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
+# Component and price data (EMI shielding and coils) 
+| Item # |Component   | Quantity  | Price    | Vendor |
+| ---  |---    | ---   | ---     | --- |
+
+# Component and price data (Covers) 
+| Item # |Component   | Quantity  | Price    | Vendor |
+| ---  |---    | ---   | ---     | --- |
+
+
+
 # Component and price data (Console and Electronics) 
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
@@ -28,7 +38,5 @@
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
-# Component and price data (Covers) 
-| Item # |Component   | Quantity  | Price    | Vendor |
-| ---  |---    | ---   | ---     | --- |
+
 
