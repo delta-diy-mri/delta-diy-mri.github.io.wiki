@@ -24,7 +24,7 @@ RF shield was made from a thin layer of solid copper tape, designed to mitigate 
 ## Building the RF coil
 1. Design the cylinder with grooves in SolidWorks, and 3D print. [File](assets/3cm_rf1.SLDPRT)
 
-2. Wind the wire on the RF wire groove.
+2. Wind the [copper wire](https://https://www.amazon.com/MAGNET-WIRE-16-AWG-Temperature/dp/B0978DQZ2R/ref=sr_1_3?crid=2UZ3V2L1PR1V0&dib=eyJ2IjoiMSJ9.6OkVPhmGGMdNURNSx1pFJXo7EJP0Yk9zG1PuEBJVuIVY4-I04FBUoPShCfd7rdNqEGCaHZ3TxCCjZt8zeHUsfKpn9_gHnjqsjlcznaP_UmwjxRk8ZMUM0rGNHrf8cll4SH3fCQodClpupsxHr7yqjh1_xWNKjFP_uCis-dgI6W1HRqH56g_d4JU_q9ERx0q0ccWA681bSXWqbYb0uY5aWFfclS4Kn7zvVPPBqUKIqew.cHH5WNPEqjVEM4Jvk7zCy65A7xJGecCtcdf7PMsLJls&dib_tag=se&keywords=16%2Bawg%2Bcopper%2Bmagnet%2Bwire&qid=1772576559&sprefix=16%2Bawg%2Bcopper%2Bmagnet%2Bwire%2Caps%2C134&sr=8-3&th=1) on the RF wire groove. 
 
 3. Measure inductance with LCR meter, it should reflect an inductance of 9.94uH.
 
