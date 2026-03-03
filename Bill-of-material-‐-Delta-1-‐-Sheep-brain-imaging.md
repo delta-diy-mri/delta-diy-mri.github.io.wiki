@@ -1,4 +1,4 @@
-# Component and price data (C magnet) 
+# C-magnet
 
 
 | Item # |Component   | Quantity  | Price    | Vendor |
@@ -12,15 +12,15 @@
 |  7 |M8 (16mm) | 1| $9 | [Amazon](https://www.amazon.com/M8-Countersunk-Socket-Furniture-20/dp/B0CKW59YS2/ref=sr_1_19?crid=IYPABCCZRM9P&dib=eyJ2IjoiMSJ9.pQOwXbzE-_KBFs0e_fTsbV2QEgsNUiGI6yow-wmvAsudG78-elpQwMG77D5ZtMR-vIFO-ndgBlxa2yNz0XYCqjTUNp0e3s9y0DhnvK5d4hxFTEX3cFcChve3pgapEeWJSRlrjTb4oD8jCBI3swc-GaJoC5dbC2cFdEM0LE3CfRldqxreasV4VXQur-zA43X381lOEDsw1l28gLrIv3e_U48jggMvZDvnHyHSQMu2DqU.4FCfThBR-OXo8vCcZlzbMpwZH-2hbZrsMRaUaXANVgQ&dib_tag=se&keywords=m8%2Bbolt%2B20mm%2Bsocket%2Bcap&qid=1755622329&sprefix=m8%2Bbolt%2B20mm%2Bsocket%2Bcap%2Caps%2C138&sr=8-19&th=1/) |
 | 8 | Countersunk Bolts (16mm)| 1 pack | $9.19 | [Amazon](https://www.amazon.com/M8-1-25-Socket-Screws-Alloy-Steel/dp/B07XBCLGYJ/ref=sxbs_pa_sp_search_thematic_btf_sspa?content-id=amzn1.sym.dc2957f5-59a0-4027-bc7c-a7d7726dcfc0%3Aamzn1.sym.dc2957f5-59a0-4027-bc7c-a7d7726dcfc0&crid=1DRCXG9WGRCI&cv_ct_cx=m8%2Bbolt%2B20mm%2Bcounter&keywords=m8%2Bbolt%2B20mm%2Bcounter&pd_rd_i=B07XBBS7ZG&pd_rd_r=887c9c3d-1b7f-49de-903e-79a02d2183a7&pd_rd_w=ovXKh&pd_rd_wg=yG3Wl&pf_rd_p=dc2957f5-59a0-4027-bc7c-a7d7726dcfc0&pf_rd_r=DGC97X2JV0KTFZZE2R75&qid=1755622495&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=m8%2Bbolt%2B20mm%2Bcounter%2Caps%2C151&sr=1-3-fb395260-7243-4e30-82ce-3176e35831b6-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm&th=1/) |
 
-# Component and price data (Gradient coils and passive shimming) 
+# Gradient coils and passive shimming 
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
-# Component and price data (RF coils) 
+# RF coils 
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
-# Component and price data (Console and Electronics) 
+# EMI shielding and coils 
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 | 1 | Nuke | 1 | $679.99 | [Amazon](https://www.amazon.com/i5-1240P-Graphics-Mounting-Bracket-Windows/dp/B0BJD5ZJFZ/ref=sr_1_1?dib=eyJ2IjoiMSJ9.d4X2XFldCe8S2dH3hzVHpl1EPLhLIrt5AtNj17xKaXtrwIxCPPOI8yR3_8BPFfURTqDTvME44-EOVz9-5152ELdSpJYLaVA-OB1PlvfJNv7kHUm8enMBfhMS56i5um-tG1BGdAo3T-vHE9IXSLxNYRkj9dyFQlflJDdpDieSuugey7HoEQdgrt7Q2nmLMoU0y5zvrc7zmr0WazGWyHvq0_pWF9lhx0fYLYDVY-mNrTk.EcDuhBjC33U9PDfCWPAsPhRdoUXatoM2EL7H2l0QLEs&dib_tag=se&keywords=intel%2BNUC12WSH&qid=1772298984&sr=8-1&th=1)|
@@ -28,11 +28,18 @@
 | 3 | RFPA | 1 | --- | --- |
 | 4 | LNA/TR_Switch | 1 | --- | --- |
 
-# Component and price data (Phantoms) 
+# Covers
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
 
-# Component and price data (Covers) 
+
+# Console and Electronics
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
+
+# Phantoms
+| Item # |Component   | Quantity  | Price    | Vendor |
+| ---  |---    | ---   | ---     | --- |
+
+
 
