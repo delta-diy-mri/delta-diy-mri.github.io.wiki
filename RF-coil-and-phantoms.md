@@ -22,7 +22,7 @@ RF shield was made from a thin layer of solid copper tape, designed to mitigate 
 
 
 ## Building the RF coil
-1. Design the cylinder with grooves in SolidWorks, and 3D print.
+1. Design the cylinder with grooves in SolidWorks, and 3D print. [File](assets/3cm_rf1.SLDPRT)
 
 2. Wind the wire on the RF wire groove.
 
