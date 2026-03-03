@@ -23,6 +23,10 @@
 # Component and price data (Console and Electronics) 
 | Item # |Component   | Quantity  | Price    | Vendor |
 | ---  |---    | ---   | ---     | --- |
+| 1 | Nuke | 1 | $679.99 | [Amazon](https://www.amazon.com/i5-1240P-Graphics-Mounting-Bracket-Windows/dp/B0BJD5ZJFZ/ref=sr_1_1?dib=eyJ2IjoiMSJ9.d4X2XFldCe8S2dH3hzVHpl1EPLhLIrt5AtNj17xKaXtrwIxCPPOI8yR3_8BPFfURTqDTvME44-EOVz9-5152ELdSpJYLaVA-OB1PlvfJNv7kHUm8enMBfhMS56i5um-tG1BGdAo3T-vHE9IXSLxNYRkj9dyFQlflJDdpDieSuugey7HoEQdgrt7Q2nmLMoU0y5zvrc7zmr0WazGWyHvq0_pWF9lhx0fYLYDVY-mNrTk.EcDuhBjC33U9PDfCWPAsPhRdoUXatoM2EL7H2l0QLEs&dib_tag=se&keywords=intel%2BNUC12WSH&qid=1772298984&sr=8-1&th=1)|
+| 2 | Redpitaya | --- | --- | --- |
+| 3 | RFPA | 1 | --- | --- |
+| 4 | LNA/TR_Switch | 1 | --- | --- |
 
 # Component and price data (Phantoms) 
 | Item # |Component   | Quantity  | Price    | Vendor |
