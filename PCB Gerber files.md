@@ -8,7 +8,7 @@ This page provides a centralized list of the PCB-related files we use in the Del
 
 | # | Description | Gerber Archive | Board File | Schematic |
 |---|-------------|---------------|------------|-----------|
-| 1 | **Preamp / Transmit Switch** – two‑amp ground plane design used for RF pre‑amplification and transmit/receive switching. | [Fab_files.zip](assets/Fab_files.zip) | [TR_switch_and_preamp_gndplane_2amps_rev4.brd](assets/TR_switch_and_preamp_gndplane_2amps_rev4.brd) | [TR_switch_and_preamp_gndplane_2amps_rev4.sch](assets/TR_switch_and_preamp_gndplane_2amps_rev4.sch) |
+| 1 | **Preamp / Transmit Switch** used for RF pre‑amplification and transmit/receive switching. | [Fab_files.zip](assets/Fab_files.zip) | [TR_switch_and_preamp_gndplane_2amps_rev4.brd](assets/TR_switch_and_preamp_gndplane_2amps_rev4.brd) | [TR_switch_and_preamp_gndplane_2amps_rev4.sch](assets/TR_switch_and_preamp_gndplane_2amps_rev4.sch) |
 
 > **Note:** the `.brd` and `.sch` files are the originals created in Eagle, now part of Fusion360 tool.
 
