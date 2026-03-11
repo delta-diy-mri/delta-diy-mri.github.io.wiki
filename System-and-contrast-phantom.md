@@ -1,1 +1,1 @@
-# Space for discussions on the phantom 
+# Details on how to build the DIY MRI phantom
