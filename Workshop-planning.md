@@ -2,11 +2,11 @@
 
 ### 1. Funding updates 
 * Score
-* Timeline
-* Safety committee - still open - SG to share document on WhatsApp
-* Budget committee - needs to be formed - including stipends - input on mentors or speakers - speakers preferred 
-* Code of conduct review - any input, please fork and PR.
-* Philips - under review
+* Timeline - Advisory council on the 03/16 
+* Safety committee - still open - SG shared document on Whatsapp - Jon/Leo/Sebastian
+* Budget committee - needs to be formed - including stipends - input on mentors or speakers - speakers preferred - cheque payments preferred- accounts - Jordan to be consulted - SG to follow - 
+* Code of conduct review - any input, please fork and PR. - add language from the safety plan related to the institution [Hopkins] policy 
+* Philips - under review -5K 
 
 ### 2. File standard updates and scanner specifications
 * Three components: Configurator, Simulator, Scanner 
@@ -16,13 +16,14 @@
 - Edit [demo file](https://github.com/imr-framework/open-mri/blob/main/src/openmrd/demo_openmri_Ctype.py) for your subsystem. Also look into [models.py](https://github.com/imr-framework/open-mri/blob/main/src/openmrd/models.py) to edit
 - Default package/scanner.yaml
 * Interfaces between subsystems - scanner.yaml specifications
-* Electronics - RFA, TR switch, LNA, GPA - FHDO 
+* Electronics - RFA, TR switch, LNA, GPA - FHDO  - discuss with Sebastian if this works
 
 ### 3. Workshop logistics
-* Budget committee items: Registration packet, travel, housing
-* Teams formation: Eventbrite - 46/50
-* Stipend applications need to be announced
-* Timelines for activities as we did for the 2025 workshop - 
+* Budget committee items: Registration packet, travel, housing - Zinia, Ajay, ... 
+* Teams formation: Eventbrite - 46/50 - reach out - please confirm - once we hit 50, ensure no dropout or have a waitlist ready - - 
+painstaking exercise - first or second week of April - BINGO idea/game oriented and adds fun/color to the workshop
+* Stipend applications need to be announced - Notice of award from NIBIB/NINDS
+* Timelines for activities as we did for the 2025 workshop - first week of April - SG to draft an initial version 
 * GitHub Discussions or Element/matrix - prefer GitHub Discussions to have all of it in one place.
 
 
