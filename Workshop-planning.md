@@ -1,3 +1,31 @@
+# 2026 DIY MRI workshop: Meeting 3 - 03/11/2026
+
+### 1. Funding updates 
+* Score
+* Timeline
+* Safety committee - still open - SG to share document on WhatsApp
+* Budget committee - needs to be formed - including stipends - input on mentors or speakers - speakers preferred 
+* Code of conduct review - any input, please fork and PR.
+* Philips - under review
+
+### 2. File standard updates and scanner specifications
+* Three components: Configurator, Simulator, Scanner 
+* Timeline - 03/31 - designs fixed and captured in scanner.yaml
+* SG to work one-on-one next week - setup times during call
+* Phantom backlog - sorry @charlotte and @zinia
+- Edit [demo file](https://github.com/imr-framework/open-mri/blob/main/src/openmrd/demo_openmri_Ctype.py) for your subsystem. Also look into [models.py](https://github.com/imr-framework/open-mri/blob/main/src/openmrd/models.py) to edit
+- Default package/scanner.yaml
+* Interfaces between subsystems - scanner.yaml specifications
+* Electronics - RFA, TR switch, LNA, GPA - FHDO 
+
+### 3. Workshop logistics
+* Budget committee items: Registration packet, travel, housing
+* Teams formation: Eventbrite - 46/50
+* Stipend applications need to be announced
+* Timelines for activities as we did for the 2025 workshop - 
+* GitHub Discussions or Element/matrix - prefer GitHub Discussions to have all of it in one place.
+
+
 # 2026 DIY MRI workshop: Meeting 2 - 01/07/2026
 
 
