@@ -1,3 +1,8 @@
+# 2026 DIY MRI workshop: Meeting 4 - 
+
+
+
+
 # 2026 DIY MRI workshop: Meeting 3 - 03/11/2026
 
 ### 1. Funding updates 
