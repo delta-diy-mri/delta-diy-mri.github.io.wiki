@@ -1,4 +1,25 @@
-# 2026 DIY MRI workshop: Meeting 4 - 
+# 2026 DIY MRI workshop: Meeting 4 - 07/07/2026
+### 1. Funding updates
+* Committed - NIH, Medirays, Multiwave, PMX
+* Committed and not obtained - Philips, GE
+
+### 2. Participant-related
+* Travel stipends - 10 students - Sebastian - [GitHub discussions/announcements](https://github.com/delta-diy-mri/delta-diy-mri.github.io/discussions/categories/announcements) - need to be done by tomorrow. SG can do both GitHub and website.  
+* Assignment to 7 teams - all by Friday - Eventbrite Excel Spread Sheet will be emailed to all by SG. There may be some dropouts but we also have a waitlist and friends who might not have registered 
+
+### 3. Mock build - 07/16 
+* Magnet - Ivan - quick update (3 - 5 min.) - 0.25T, 4mT inhomogeneity, 7cm. DSV
+* Passive shimming - Rachel - next week
+* RF - Charlotte - coil/electronics - TX/RX switch, TX amp, Preamp, Coil. 
+* Gradients - Sebastian - after site visit - planar gradients (may not be for July 16th)
+
+### 4. Housekeeping - time permitting
+* Logistics - Charlotte and Jon travel
+* New discussion forums - please engage with your teams - at least one meeting prior to the workshop
+* Committees and leads - NIH-mandate/oriented - Safety, Outreach, Resource sharing, Sustainability, Reporting    
+* Registration committee - Zinia lead ($1700+)
+ 
+<img width="1295" height="636" alt="image" src="https://github.com/user-attachments/assets/dc683ff2-43d7-4d3c-aa64-3be6cbabaad5" />
 
 
 
